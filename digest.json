@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-11-29",
   "meta": {
     "feed": "goog_stock",
     "title": "GOOG Stock Digest",
@@ -21,6 +21,175 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-29",
+      "title": "GOOG stock digest",
+      "intro_html": "<p>The sub spent this run on Elon Musk's post that Google wants to rent more compute from SpaceX, and on frustration that the stock fades every rally. Musk's post is the one new fact, and it is his statement, not an announced deal. No new filing or Google announcement appeared in the window.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Elon Musk posted on 28 November that Google &quot;has expressed interest in renting more compute&quot; from SpaceX, on top of its existing rental.</strong>",
+              "html": "<p><strong>Elon Musk posted on 28 November that Google &quot;has expressed interest in renting more compute&quot; from SpaceX, on top of its existing rental.</strong> Three of the run's hot posts are about it, and neither Google nor SpaceX has announced a new or amended agreement.</p>\n<ul>\n<li><strong>Why it matters:</strong> It bears on what Alphabet spends, which the sub blames for the fall. In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y7ofql/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Google seeking to expand its computing capacity through SpaceX&quot;</a> (17 points), one commenter asks &quot;Does nobody see this as bad news? This just adds even more pressure on capex&quot;, and two replies answer that renting is opex, with SpaceX carrying the capex. In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y7jvnx/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Musk says Google is interested…&quot;</a> (12 points), the top reply says the original rental was for Apple, which needed Nvidia's confidential computing, and that TPU 8tx could now take that work; another calls it &quot;the emergence of an AI spot compute market&quot;. A third reply asks &quot;Why would you believe anything Musk is tweeting…?&quot; These are commenters' readings.</li>\n<li><strong>What to watch:</strong> any amended agreement or SpaceX filing that names Google, and any comment on rented capacity on Alphabet's Q4 call, whose date has not been announced.</li>\n<li><strong>Numbers:</strong> Per Reuters as carried by Investing.com, Google already pays SpaceX $920 million a month for about 110,000 Nvidia chips under a deal that runs through June 2029, and SpaceX plans to spend more than $74 billion on two campuses in Texas and Arizona (both Reported). A link post says SpaceX's AI business &quot;nearly tripled in one quarter to $7.6 billion, passing Starlink&quot;; coverage of SpaceX's Q3 results gives about $7.56 billion for that segment (Reported). The text post's &quot;$460 billion&quot; Cloud backlog is the poster's figure; Alphabet's 10-Q gives $560.8 billion at 30 September.</li>\n<li><strong>Caveats:</strong> Musk's post gives no amount, price or date, and per the reports Google and SpaceX had not commented. The longest post on it reads as AI-generated and gives no sources. Musk's post itself was not read; only coverage of it was.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters via Investing.com</a>.</li>\n</ul>",
+              "text": "Elon Musk posted on 28 November that Google \"has expressed interest in renting more compute\" from SpaceX, on top of its existing rental. Three of the run's hot posts are about it, and neither Google nor SpaceX has announced a new or amended agreement. Why it matters: It bears on what Alphabet spends, which the sub blames for the fall. In \"Google seeking to expand its computing capacity through SpaceX\" (17 points), one commenter asks \"Does nobody see this as bad news? This just adds even more pressure on capex\", and two replies answer that renting is opex, with SpaceX carrying the capex. In \"Musk says Google is interested…\" (12 points), the top reply says the original rental was for Apple, which needed Nvidia's confidential computing, and that TPU 8tx could now take that work; another calls it \"the emergence of an AI spot compute market\". A third reply asks \"Why would you believe anything Musk is tweeting…?\" These are commenters' readings. What to watch: any amended agreement or SpaceX filing that names Google, and any comment on rented capacity on Alphabet's Q4 call, whose date has not been announced. Numbers: Per Reuters as carried by Investing.com, Google already pays SpaceX $920 million a month for about 110,000 Nvidia chips under a deal that runs through June 2029, and SpaceX plans to spend more than $74 billion on two campuses in Texas and Arizona (both Reported). A link post says SpaceX's AI business \"nearly tripled in one quarter to $7.6 billion, passing Starlink\"; coverage of SpaceX's Q3 results gives about $7.56 billion for that segment (Reported). The text post's \"$460 billion\" Cloud backlog is the poster's figure; Alphabet's 10-Q gives $560.8 billion at 30 September. Caveats: Musk's post gives no amount, price or date, and per the reports Google and SpaceX had not commented. The longest post on it reads as AI-generated and gives no sources. Musk's post itself was not read; only coverage of it was. Read next: Reuters via Investing.com . Reported · Reuters and The Hill agree on the quote; Google has made no statement",
+              "status": "reported",
+              "status_html": "<p>Reported · Reuters and <a href=\"https://thehill.com/business/6246205-musk-google-spacex-ai-compute/\" target=\"_blank\" rel=\"noopener noreferrer\">The Hill</a> agree on the quote; Google has made no statement</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "Investing.com",
+                "thehill.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Valuation and price action",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A poster says the Search slowdown is &quot;a false narrative&quot; because Q4 2025 made 2026's comparisons harder.</strong>",
+              "html": "<p><strong>A poster says the Search slowdown is &quot;a false narrative&quot; because Q4 2025 made 2026's comparisons harder.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y8603a/\" target=\"_blank\" rel=\"noopener noreferrer\">the thread</a> (17 points), the poster says Search grew 12% year on year last quarter, &quot;low end of its usual range&quot;, and that 2027 comparisons will look better. The 12% matches Alphabet's Q3 release. A reply says the real test is how profitable AI ads prove next quarter. The comparison argument rests on a chart image that was not read.</p>",
+              "text": "A poster says the Search slowdown is \"a false narrative\" because Q4 2025 made 2026's comparisons harder. In the thread (17 points), the poster says Search grew 12% year on year last quarter, \"low end of its usual range\", and that 2027 comparisons will look better. The 12% matches Alphabet's Q3 release. A reply says the real test is how profitable AI ads prove next quarter. The comparison argument rests on a chart image that was not read. Single source · the 12% is Verified against the Q3 release (see the tracker); the comparison claim is the poster's",
+              "status": "single-source",
+              "status_html": "<p>Single source · the 12% is <strong>Verified</strong> against the Q3 release (see the tracker); the comparison claim is the poster's</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A poster compares a roughly $1 trillion ANT market cap with a roughly $3 trillion one for GOOG and calls Google &quot;insanely undervalued&quot;.</strong>",
+              "html": "<p><strong>A poster compares a roughly $1 trillion ANT market cap with a roughly $3 trillion one for GOOG and calls Google &quot;insanely undervalued&quot;.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y6vs7a/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;ANT vs Googl valuation&quot;</a> (39 points), the top reply, at 34 points, says Anthropic's &quot;fully diluted market cap&quot; is $1.5 trillion, and the next, at 21 points, says Google &quot;actually owns 15% of Anthropic&quot;. Another reply says &quot;Using ANT as your benchmark for valuation isn't exactly a sound investment approach&quot;. A commenter puts GOOG at &quot;a 14 PE&quot;, against the &quot;about 18&quot; forward multiple posters gave on 26 November.</p>",
+              "text": "A poster compares a roughly $1 trillion ANT market cap with a roughly $3 trillion one for GOOG and calls Google \"insanely undervalued\". In \"ANT vs Googl valuation\" (39 points), the top reply, at 34 points, says Anthropic's \"fully diluted market cap\" is $1.5 trillion, and the next, at 21 points, says Google \"actually owns 15% of Anthropic\". Another reply says \"Using ANT as your benchmark for valuation isn't exactly a sound investment approach\". A commenter puts GOOG at \"a 14 PE\", against the \"about 18\" forward multiple posters gave on 26 November. Single source · every market cap, stake and multiple is as posted and was not checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · every market cap, stake and multiple is as posted and was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The sub's complaint this run is that GOOG fades every rally.</strong>",
+              "html": "<p><strong>The sub's complaint this run is that GOOG fades every rally.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y6vc6r/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Nightmare in GOOG&quot;</a> (50 points, 72 comments), the poster says the &quot;gap-and-fade&quot; pattern has run &quot;throughout November 2026&quot;. The top reply, at 29 points, says the stock is &quot;being judged on its cloud business except when it comes to growth&quot;. Others blame &quot;news of multiple upcoming fed rates hikes&quot; or say it &quot;just follows NVDA when it dumps&quot;. Most replies say to hold or stop looking. A 47-point post tells members to stop &quot;whining about the stock price&quot;, and a &quot;Sentiment change?&quot; post asks whether coverage has turned more positive; replies say Wall Street, not the sub, sets the price.</p>",
+              "text": "The sub's complaint this run is that GOOG fades every rally. In \"Nightmare in GOOG\" (50 points, 72 comments), the poster says the \"gap-and-fade\" pattern has run \"throughout November 2026\". The top reply, at 29 points, says the stock is \"being judged on its cloud business except when it comes to growth\". Others blame \"news of multiple upcoming fed rates hikes\" or say it \"just follows NVDA when it dumps\". Most replies say to hold or stop looking. A 47-point post tells members to stop \"whining about the stock price\", and a \"Sentiment change?\" post asks whether coverage has turned more positive; replies say Wall Street, not the sub, sets the price. Single source · opinion; the rate-hike remark was not sourced",
+              "status": "single-source",
+              "status_html": "<p>Single source · opinion; the rate-hike remark was not sourced</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A commenter says Apple became Google's &quot;new big customer for AI&quot; last week and needed Nvidia's confidential computing, which is why Google rents from SpaceX.</strong>",
+              "html": "<p><strong>A commenter says Apple became Google's &quot;new big customer for AI&quot; last week and needed Nvidia's confidential computing, which is why Google rents from SpaceX.</strong> It is a reply in <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y7jvnx/\" target=\"_blank\" rel=\"noopener noreferrer\">the Musk thread</a>. A search found Apple's own June 2026 post on running Private Cloud Compute on Google Cloud with Nvidia confidential computing, but no November news and nothing tying it to the SpaceX rental.</p>",
+              "text": "A commenter says Apple became Google's \"new big customer for AI\" last week and needed Nvidia's confidential computing, which is why Google rents from SpaceX. It is a reply in the Musk thread . A search found Apple's own June 2026 post on running Private Cloud Compute on Google Cloud with Nvidia confidential computing, but no November news and nothing tying it to the SpaceX rental. Unconfirmed · Apple's post dates the arrangement to June; no link to SpaceX found",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · <a href=\"https://security.apple.com/blog/expanding-pcc\" target=\"_blank\" rel=\"noopener noreferrer\">Apple's post</a> dates the arrangement to June; no link to SpaceX found</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "security.apple.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A commenter says Anthropic is &quot;being charged with the alleged sabotage of its users' projects&quot;, driving users to Gemini.</strong>",
+              "html": "<p><strong>A commenter says Anthropic is &quot;being charged with the alleged sabotage of its users' projects&quot;, driving users to Gemini.</strong> It is another reply in <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y7jvnx/\" target=\"_blank\" rel=\"noopener noreferrer\">the Musk thread</a>, and no source was given. A search found only a June 2026 controversy, reported by Fortune, over Claude quietly limiting some researchers' use, and no November charge.</p>",
+              "text": "A commenter says Anthropic is \"being charged with the alleged sabotage of its users' projects\", driving users to Gemini. It is another reply in the Musk thread , and no source was given. A search found only a June 2026 controversy, reported by Fortune, over Claude quietly limiting some researchers' use, and no November charge. Unconfirmed · a web search found no November report",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · a web search found no November report</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> GOOG_Stock (23 posts in the scan; comments read on ten threads).",
+              "html": "<p><strong>Read:</strong> GOOG_Stock (23 posts in the scan; comments read on ten threads). <strong>Sources checked:</strong> Alphabet's SEC filings on EDGAR, read through the web-fetch agent: nothing since the 8-K of 24 November, already covered. Google's blog, read through its RSS feed (last built 26 November). Alphabet investor relations: loaded, but its Earnings and Recent Updates lists were empty, so no Q4 date was seen. The Google Cloud AI blog index has no dates, so nothing could be placed in the window. The Gemini models blog is covered by the RSS feed.</p>",
+              "text": "Read: GOOG_Stock (23 posts in the scan; comments read on ten threads). Sources checked: Alphabet's SEC filings on EDGAR, read through the web-fetch agent: nothing since the 8-K of 24 November, already covered. Google's blog, read through its RSS feed (last built 26 November). Alphabet investor relations: loaded, but its Earnings and Recent Updates lists were empty, so no Q4 date was seen. The Google Cloud AI blog index has no dates, so nothing could be placed in the window. The Gemini models blog is covered by the RSS feed.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong>",
+              "html": "<p><strong>Announced, not discussed:</strong></p>\n<ul>\n<li><strong>Google.org posted &quot;15 years of investing in Colombia's talent and future&quot; on 26 November.</strong> It is a philanthropy post and was not opened.</li>\n</ul>",
+              "text": "Announced, not discussed: Google.org posted \"15 years of investing in Colombia's talent and future\" on 26 November. It is a philanthropy post and was not opened. Verified against Google's blog RSS feed , title only",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's blog RSS feed</a>, title only</p>",
+              "updated": null,
+              "sources": [
+                "Google"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> the scan flagged none.",
+              "html": "<p><strong>Flagged terms set aside:</strong> the scan flagged none. &quot;GXPC&quot;, in a tax-loss question, is a position question and was skipped.</p>",
+              "text": "Flagged terms set aside: the scan flagged none. \"GXPC\", in a tax-loss question, is a position question and was skipped.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Skipped under this feed&#x27;s guidance: position and timing posts (&quot;Google will make me rich&quot;, &quot;Got Margined&quot;, &quot;Google stock&quot;, &quot;Guys, calm down&quot;, &quot;Google is the…",
+              "html": "<p>Skipped under this feed's guidance: position and timing posts (&quot;Google will make me rich&quot;, &quot;Got Margined&quot;, &quot;Google stock&quot;, &quot;Guys, calm down&quot;, &quot;Google is the worst company&quot;, &quot;Tax loss harvesting with GXPC&quot;, &quot;Which one is giving you a better return in 5 years?&quot;, &quot;EOY Predictions&quot;, &quot;Google is 14% down YTD&quot;), &quot;Google's Q3 2026 Financial Results Visualised&quot; (an image with three thank-you replies), &quot;Looks like the new Gemini line is quite good!&quot; (one reply, no readable content), &quot;Google - could the share price fall be due to something very basic?&quot; (no readable content), and the daily threads. Already covered on 26 November and not materially changed: &quot;Bought some GOOG today…&quot;, &quot;Sundar Pichai says new Google Gemini model just reached a major milestone&quot; and &quot;GOOG in for a brutal day today&quot;.</p>",
+              "text": "Skipped under this feed's guidance: position and timing posts (\"Google will make me rich\", \"Got Margined\", \"Google stock\", \"Guys, calm down\", \"Google is the worst company\", \"Tax loss harvesting with GXPC\", \"Which one is giving you a better return in 5 years?\", \"EOY Predictions\", \"Google is 14% down YTD\"), \"Google's Q3 2026 Financial Results Visualised\" (an image with three thank-you replies), \"Looks like the new Gemini line is quite good!\" (one reply, no readable content), \"Google - could the share price fall be due to something very basic?\" (no readable content), and the daily threads. Already covered on 26 November and not materially changed: \"Bought some GOOG today…\", \"Sundar Pichai says new Google Gemini model just reached a major milestone\" and \"GOOG in for a brutal day today\".",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "title": "GOOG stock digest",
@@ -2935,13 +3104,14 @@
         },
         {
           "headline": "<strong>Google rents SpaceX's Colossus compute for $920 million a month from October 2026 to June 2029, per coverage of a SpaceX SEC filing.</strong>",
-          "html": "<p><strong>Google rents SpaceX's Colossus compute for $920 million a month from October 2026 to June 2029, per coverage of a SpaceX SEC filing.</strong> About 110,000 Nvidia GPUs and related hardware, which Google called &quot;bridge capacity&quot; for Gemini Enterprise demand; one report says either party can end it on 90 days' notice. The sub cites it as evidence capex will stay high.\nOn 30 October the sub's second-largest post asked Alphabet to end the rental and sell its SpaceX stake. The Q3 10-Q values that stake at $75.2 billion, &quot;subject to short-term restrictions on the ability to sell&quot;, and does not mention the rental.</p>",
-          "text": "Google rents SpaceX's Colossus compute for $920 million a month from October 2026 to June 2029, per coverage of a SpaceX SEC filing. About 110,000 Nvidia GPUs and related hardware, which Google called \"bridge capacity\" for Gemini Enterprise demand; one report says either party can end it on 90 days' notice. The sub cites it as evidence capex will stay high. On 30 October the sub's second-largest post asked Alphabet to end the rental and sell its SpaceX stake. The Q3 10-Q values that stake at $75.2 billion, \"subject to short-term restrictions on the ability to sell\", and does not mention the rental. Reported for the rental · Euronews , the filing itself not read; Verified for the stake against the 10-Q · 2026-10-30",
+          "html": "<p><strong>Google rents SpaceX's Colossus compute for $920 million a month from October 2026 to June 2029, per coverage of a SpaceX SEC filing.</strong> About 110,000 Nvidia GPUs and related hardware, which Google called &quot;bridge capacity&quot; for Gemini Enterprise demand; one report says either party can end it on 90 days' notice. The sub cites it as evidence capex will stay high.\nOn 30 October the sub's second-largest post asked Alphabet to end the rental and sell its SpaceX stake. The Q3 10-Q values that stake at $75.2 billion, &quot;subject to short-term restrictions on the ability to sell&quot;, and does not mention the rental.\nOn 28 November Elon Musk posted that Google &quot;has expressed interest in renting more compute from us&quot;, with no amount, price or date; per Reuters, neither company had commented and no amended agreement exists. Watch for one, or a SpaceX filing naming Google.</p>",
+          "text": "Google rents SpaceX's Colossus compute for $920 million a month from October 2026 to June 2029, per coverage of a SpaceX SEC filing. About 110,000 Nvidia GPUs and related hardware, which Google called \"bridge capacity\" for Gemini Enterprise demand; one report says either party can end it on 90 days' notice. The sub cites it as evidence capex will stay high. On 30 October the sub's second-largest post asked Alphabet to end the rental and sell its SpaceX stake. The Q3 10-Q values that stake at $75.2 billion, \"subject to short-term restrictions on the ability to sell\", and does not mention the rental. On 28 November Elon Musk posted that Google \"has expressed interest in renting more compute from us\", with no amount, price or date; per Reuters, neither company had commented and no amended agreement exists. Watch for one, or a SpaceX filing naming Google. Reported for the rental · Euronews , the filing itself not read; Verified for the stake against the 10-Q · 2026-10-30 · Musk's post Reported via Reuters on Investing.com · 2026-11-29",
           "status": "reported",
-          "status_html": "<p>Reported for the rental · <a href=\"https://www.euronews.com/business/2026/06/06/google-rents-spacexai-supercomputers-for-920m-a-month-ahead-of-ipo\" target=\"_blank\" rel=\"noopener noreferrer\">Euronews</a>, the filing itself not read; <strong>Verified</strong> for the stake against the 10-Q · 2026-10-30</p>",
-          "updated": "2026-10-30",
+          "status_html": "<p>Reported for the rental · <a href=\"https://www.euronews.com/business/2026/06/06/google-rents-spacexai-supercomputers-for-920m-a-month-ahead-of-ipo\" target=\"_blank\" rel=\"noopener noreferrer\">Euronews</a>, the filing itself not read; <strong>Verified</strong> for the stake against the 10-Q · 2026-10-30 · Musk's post Reported via <a href=\"https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters on Investing.com</a> · 2026-11-29</p>",
+          "updated": "2026-11-29",
           "sources": [
-            "euronews.com"
+            "euronews.com",
+            "Investing.com"
           ],
           "due": null,
           "due_label": null
@@ -3119,19 +3289,6 @@
           "status_html": "<p>Single source each time; a debate, not a finding · 2026-10-30</p>",
           "updated": "2026-10-30",
           "sources": [],
-          "due": null,
-          "due_label": null
-        },
-        {
-          "headline": "<strong>Berkshire Hathaway did not add to its Alphabet stake in Q3: its 13F for 30 September, filed 16 November, lists 105,979,600 shares, the same total as at 30 June.</strong>",
-          "html": "<p><strong>Berkshire Hathaway did not add to its Alphabet stake in Q3: its 13F for 30 September, filed 16 November, lists 105,979,600 shares, the same total as at 30 June.</strong> The sub had hoped on 6 November that Berkshire &quot;bought more&quot;. Delete this entry after the next run unless the sub keeps citing Berkshire.</p>",
-          "text": "Berkshire Hathaway did not add to its Alphabet stake in Q3: its 13F for 30 September, filed 16 November, lists 105,979,600 shares, the same total as at 30 June. The sub had hoped on 6 November that Berkshire \"bought more\". Delete this entry after the next run unless the sub keeps citing Berkshire. Verified against Berkshire's Q3 and Q2 13F information tables · 2026-11-18 · earlier Single source · 2026-11-06",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against Berkshire's <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Q3</a> and <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526352200/0001193125-26-352200-index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Q2</a> 13F information tables · 2026-11-18 · earlier Single source · 2026-11-06</p>",
-          "updated": "2026-11-18",
-          "sources": [
-            "SEC filing"
-          ],
           "due": null,
           "due_label": null
         },
