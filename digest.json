@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-02",
   "meta": {
     "feed": "goog_stock",
     "title": "GOOG Stock Digest",
@@ -21,6 +21,173 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-02",
+      "title": "GOOG stock digest",
+      "intro_html": "<p>The sub spent this run celebrating a two-day rally back toward $300, which posters tie to a Business Insider report that Google plans to make Search a &quot;personal knowledge agent&quot;, to a DeepMind interview, and to OpenRouter spending data. No story qualified for Must know: the Search plan is a press report of an internal roadmap that Google has not announced, and nothing else passed two of the feed's tests. Warren Buffett's death on 1 December also drew a large thread.</p>",
+      "sections": [
+        {
+          "heading": "AI models and products",
+          "category": "ai",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Business Insider reported that Search chief Liz Reid shared an internal roadmap in October to make Search a &quot;personal knowledge agent&quot; in 2027 and beyond.</strong>",
+              "html": "<p><strong>Business Insider reported that Search chief Liz Reid shared an internal roadmap in October to make Search a &quot;personal knowledge agent&quot; in 2027 and beyond.</strong> Per coverage of the report, the agent would make recommendations and carry out tasks, and would need broad access to users' apps and data. In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y9fki2/\" target=\"_blank\" rel=\"noopener noreferrer\">the link post</a> (84 points), top replies compare it with Meta's Muse agent and say Google &quot;can monetize with partners&quot;; a reply at -4 argues Apple's on-device agent will cost less to run and keep data private. In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1ya81xb/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Could someone explain how a new search ai agent would help with search revenue?&quot;</a>, the top answer says people &quot;engage with search ai tools longer&quot; and so see more ads, and others expect commissions or per-action fees. One commenter notes there are no ads in AI Mode yet. These are commenters' readings. Coverage puts the stock's gain on 30 November at about 5% to 7%, varying by source and share class, and also credits Morgan Stanley (see Analyst coverage).</p>",
+              "text": "Business Insider reported that Search chief Liz Reid shared an internal roadmap in October to make Search a \"personal knowledge agent\" in 2027 and beyond. Per coverage of the report, the agent would make recommendations and carry out tasks, and would need broad access to users' apps and data. In the link post (84 points), top replies compare it with Meta's Muse agent and say Google \"can monetize with partners\"; a reply at -4 argues Apple's on-device agent will cost less to run and keep data private. In \"Could someone explain how a new search ai agent would help with search revenue?\" , the top answer says people \"engage with search ai tools longer\" and so see more ads, and others expect commissions or per-action fees. One commenter notes there are no ads in AI Mode yet. These are commenters' readings. Coverage puts the stock's gain on 30 November at about 5% to 7%, varying by source and share class, and also credits Morgan Stanley (see Analyst coverage). Reported · via Yahoo Finance ; the Business Insider article was not read, and a search found no Google announcement or spokesperson statement using the phrase",
+              "status": "reported",
+              "status_html": "<p>Reported · via <a href=\"https://finance.yahoo.com/technology/ai/articles/google-wants-search-become-personal-231613908.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a>; the Business Insider article was not read, and a search found no Google announcement or spokesperson statement using the phrase</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "Yahoo Finance"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Users spent more on Google's models than on Anthropic's on OpenRouter on 29 November, according to OpenRouter data as reported.</strong>",
+              "html": "<p><strong>Users spent more on Google's models than on Anthropic's on OpenRouter on 29 November, according to OpenRouter data as reported.</strong> Coverage gives Google about 51.5% of combined Google and Anthropic spending that day and ties it to Gemini 4 Neon. OpenRouter gave no dollar totals. In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y9leo1/\" target=\"_blank\" rel=\"noopener noreferrer\">the link post</a> (155 points, the run's top post), one commenter says they canceled Gemini mid-year but it is &quot;now my primary model&quot;. A reply at -2 points says &quot;open router is only a tiny proportion of total token spent&quot;, so the data is not meaningful.</p>",
+              "text": "Users spent more on Google's models than on Anthropic's on OpenRouter on 29 November, according to OpenRouter data as reported. Coverage gives Google about 51.5% of combined Google and Anthropic spending that day and ties it to Gemini 4 Neon. OpenRouter gave no dollar totals. In the link post (155 points, the run's top post), one commenter says they canceled Gemini mid-year but it is \"now my primary model\". A reply at -2 points says \"open router is only a tiny proportion of total token spent\", so the data is not meaningful. Reported · via Tech Startups and GIGAZINE ; OpenRouter's own post was not read, and some reports give 30 November",
+              "status": "reported",
+              "status_html": "<p>Reported · via <a href=\"https://techstartups.com/2026/11/30/google-overtakes-anthropic-in-ai-model-spending-for-the-first-time-in-2026-openrouter-finds/\" target=\"_blank\" rel=\"noopener noreferrer\">Tech Startups</a> and <a href=\"https://gigazine.net/gsc_news/en/20261201-google-overtook-anthropic/\" target=\"_blank\" rel=\"noopener noreferrer\">GIGAZINE</a>; OpenRouter's own post was not read, and some reports give 30 November</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "techstartups.com",
+                "gigazine.net"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>DeepMind's head Koray Kavukcuoglu told the Financial Times that recursive self-improvement drove Gemini's recent gains, per coverage published on 29 November.</strong>",
+              "html": "<p><strong>DeepMind's head Koray Kavukcuoglu told the Financial Times that recursive self-improvement drove Gemini's recent gains, per coverage published on 29 November.</strong> A post, <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y9yfv6/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Why RSI helps Google's Gemini catch up faster&quot;</a> (27 points), says the interview caused &quot;Google's big jump&quot;, and argues the approach favours catch-up players with plenty of compute. Its figures, including &quot;GraphWalks: 95 vs Claude's 67&quot; and TPU v7 and v8 &quot;in mass production&quot;, are the poster's, with no source. A commenter in <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y9c5ny/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;We are so back&quot;</a> also credits the interview. Per coverage, Kavukcuoglu said Neon set daily usage records but gave no numbers, and commentators note he gave no data on how much self-improvement contributed.</p>",
+              "text": "DeepMind's head Koray Kavukcuoglu told the Financial Times that recursive self-improvement drove Gemini's recent gains, per coverage published on 29 November. A post, \"Why RSI helps Google's Gemini catch up faster\" (27 points), says the interview caused \"Google's big jump\", and argues the approach favours catch-up players with plenty of compute. Its figures, including \"GraphWalks: 95 vs Claude's 67\" and TPU v7 and v8 \"in mass production\", are the poster's, with no source. A commenter in \"We are so back\" also credits the interview. Per coverage, Kavukcuoglu said Neon set daily usage records but gave no numbers, and commentators note he gave no data on how much self-improvement contributed. Reported · via Finimize and Startup Fortune ; the FT article was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · via <a href=\"https://finimize.com/content/deepmind-says-recursive-self-improvement-is-speeding-up-gemini\" target=\"_blank\" rel=\"noopener noreferrer\">Finimize</a> and <a href=\"https://startupfortune.com/google-deepmind-says-ai-is-speeding-up-gemini-but-hasnt-shown-how-much/\" target=\"_blank\" rel=\"noopener noreferrer\">Startup Fortune</a>; the FT article was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "finimize.com",
+                "startupfortune.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Analyst coverage",
+          "category": "analysts",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Morgan Stanley added Alphabet to its Fresh Money Buy List, per coverage of the 30 November move.</strong>",
+              "html": "<p><strong>Morgan Stanley added Alphabet to its Fresh Money Buy List, per coverage of the 30 November move.</strong> A commenter in <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y9c5ny/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;We are so back&quot;</a> says the firm &quot;listed GOOGL as one of the top 10 stocks to buy today&quot;.</p>",
+              "text": "Morgan Stanley added Alphabet to its Fresh Money Buy List, per coverage of the 30 November move. A commenter in \"We are so back\" says the firm \"listed GOOGL as one of the top 10 stocks to buy today\". Reported · via Yahoo Finance ; the note is paywalled and not read",
+              "status": "reported",
+              "status_html": "<p>Reported · via <a href=\"https://finance.yahoo.com/technology/ai/articles/google-wants-search-become-personal-231613908.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a>; the note is paywalled and not read</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "Yahoo Finance"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The sub reads the rally as a turn, and its sceptics say it is two days old.</strong>",
+              "html": "<p><strong>The sub reads the rally as a turn, and its sceptics say it is two days old.</strong> <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1ya9y0a/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;300 dolla baby, we are so back&quot;</a> (136 points) and <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1y9c5ny/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;We are so back&quot;</a> (128 points) lead the hot list; the top reply in the second, at 68 points, says &quot;we'll be back at 260 on friday&quot;. In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yadiec/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;People are so short-sighted on the stock.&quot;</a> (39 points), the top reply, at 54 points, calls the post &quot;ironic&quot; &quot;in the wake of a 2-day recovery&quot;. A commenter says the stock closed at $296 that day.</p>",
+              "text": "The sub reads the rally as a turn, and its sceptics say it is two days old. \"300 dolla baby, we are so back\" (136 points) and \"We are so back\" (128 points) lead the hot list; the top reply in the second, at 68 points, says \"we'll be back at 260 on friday\". In \"People are so short-sighted on the stock.\" (39 points), the top reply, at 54 points, calls the post \"ironic\" \"in the wake of a 2-day recovery\". A commenter says the stock closed at $296 that day. Single source · opinion; prices as posted",
+              "status": "single-source",
+              "status_html": "<p>Single source · opinion; prices as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Warren Buffett died on 1 December at 96, and the sub's thread is a tribute.</strong>",
+              "html": "<p><strong>Warren Buffett died on 1 December at 96, and the sub's thread is a tribute.</strong> <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yajnmv/\" target=\"_blank\" rel=\"noopener noreferrer\">The link post</a> (78 points) quotes his final Thanksgiving letter. A separate post, &quot;Warren Buffett bought GOOGLE. It's not just Greg Abel.&quot; (3 points), has no readable content. Berkshire's Alphabet holding was not checked.</p>",
+              "text": "Warren Buffett died on 1 December at 96, and the sub's thread is a tribute. The link post (78 points) quotes his final Thanksgiving letter. A separate post, \"Warren Buffett bought GOOGLE. It's not just Greg Abel.\" (3 points), has no readable content. Berkshire's Alphabet holding was not checked. Verified against the title of Berkshire's release , found by search and not opened",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the title of <a href=\"https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus\" target=\"_blank\" rel=\"noopener noreferrer\">Berkshire's release</a>, found by search and not opened</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "businesswire.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> GOOG_Stock (22 posts in the scan; comments read on ten threads).",
+              "html": "<p><strong>Read:</strong> GOOG_Stock (22 posts in the scan; comments read on ten threads). <strong>Sources checked:</strong> Alphabet's SEC filings on EDGAR, read through the web-fetch agent. Google's blog, read through its RSS feed (last built 1 December); it also covers the Gemini models blog. Alphabet investor relations: loaded, but its Earnings and News lists were empty, so no Q4 date was seen. The Google Cloud AI blog index has no dates, so nothing could be placed in the window.</p>",
+              "text": "Read: GOOG_Stock (22 posts in the scan; comments read on ten threads). Sources checked: Alphabet's SEC filings on EDGAR, read through the web-fetch agent. Google's blog, read through its RSS feed (last built 1 December); it also covers the Gemini models blog. Alphabet investor relations: loaded, but its Earnings and News lists were empty, so no Q4 date was seen. The Google Cloud AI blog index has no dates, so nothing could be placed in the window.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong>",
+              "html": "<p><strong>Announced, not discussed:</strong></p>\n<ul>\n<li><strong>Alphabet filed six Form 4s on 30 November, and a Form 144 was filed on 1 December.</strong> None was opened, so the insiders and amounts are not given here.</li>\n<li><strong>Google rolled out a model-training control for Search Services History on 30 November, and posted new Search audience and performance tools on 1 December.</strong> Neither was opened.</li>\n<li><strong>Also on Google's blog since 29 November:</strong> an Antigravity post on agents in software engineering, Black Friday shopping trends, CellGemma from DeepMind, the December Android drop and Android 17 release, a Google Photos video maker, Ask Family Link, YouTube Recap and end-of-year lists, and a Dataland artist residency. None was opened.</li>\n</ul>",
+              "text": "Announced, not discussed: Alphabet filed six Form 4s on 30 November, and a Form 144 was filed on 1 December. None was opened, so the insiders and amounts are not given here. Google rolled out a model-training control for Search Services History on 30 November, and posted new Search audience and performance tools on 1 December. Neither was opened. Also on Google's blog since 29 November: an Antigravity post on agents in software engineering, Black Friday shopping trends, CellGemma from DeepMind, the December Android drop and Android 17 release, a Google Photos video maker, Ask Family Link, YouTube Recap and end-of-year lists, and a Dataland artist residency. None was opened. Verified against the EDGAR filing list as read on 2 December Status: Verified against Google's blog RSS feed, titles only: training control , Search updates Status: Verified against Google's blog RSS feed",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001652044&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR filing list</a> as read on 2 December Status: <strong>Verified</strong> against Google's blog RSS feed, titles only: <a href=\"https://blog.google/products-and-platforms/products/search/search-services-history-controls/\" target=\"_blank\" rel=\"noopener noreferrer\">training control</a>, <a href=\"https://blog.google/products-and-platforms/products/search/discovery-updates-insights/\" target=\"_blank\" rel=\"noopener noreferrer\">Search updates</a> Status: <strong>Verified</strong> against Google's blog RSS feed</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing",
+                "Google"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> the scan flagged none.",
+              "html": "<p><strong>Flagged terms set aside:</strong> the scan flagged none.</p>",
+              "text": "Flagged terms set aside: the scan flagged none.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Skipped under this feed&#x27;s guidance: position and timing posts (&quot;10% of NW&quot;, &quot;Free Money.",
+              "html": "<p>Skipped under this feed's guidance: position and timing posts (&quot;10% of NW&quot;, &quot;Free Money. 350%&quot;, &quot;Most likely to succeed&quot;, &quot;GOOG needs compute&quot;, &quot;Google is underrated&quot;), the daily threads, which held options talk and one-liners, and posts already covered on 29 November and not materially changed: the three SpaceX compute posts, &quot;Search slowdown is a false narrative&quot;, &quot;Sentiment change?&quot;, &quot;Google will make me rich&quot;, &quot;Got Margined&quot; and &quot;Google stock&quot;.</p>",
+              "text": "Skipped under this feed's guidance: position and timing posts (\"10% of NW\", \"Free Money. 350%\", \"Most likely to succeed\", \"GOOG needs compute\", \"Google is underrated\"), the daily threads, which held options talk and one-liners, and posts already covered on 29 November and not materially changed: the three SpaceX compute posts, \"Search slowdown is a false narrative\", \"Sentiment change?\", \"Google will make me rich\", \"Got Margined\" and \"Google stock\".",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "GOOG stock digest",
@@ -2839,29 +3006,17 @@
       "items": [
         {
           "headline": "<strong>Gemini 4 Argon: announced 30 September 2026, generally available 13 October 2026.</strong>",
-          "html": "<p><strong>Gemini 4 Argon: announced 30 September 2026, generally available 13 October 2026.</strong> Live for developers via the API in AI Studio and the Gemini platform and on Google Cloud, for AI Ultra subscribers in Antigravity, and for AI Ultra and Pro subscribers in the Gemini app and AI Mode in Search. No free-tier or AI Plus access. Introductory API pricing is $2 per million input tokens and $10 per million output tokens; it rises to $4 and $20 after 30 November 2026. Google claims a #1 ranking on the Vals Index, which is its own benchmark claim. Watch the pricing step-up, and whether cheaper tiers gain access.</p>",
-          "text": "Gemini 4 Argon: announced 30 September 2026, generally available 13 October 2026. Live for developers via the API in AI Studio and the Gemini platform and on Google Cloud, for AI Ultra subscribers in Antigravity, and for AI Ultra and Pro subscribers in the Gemini app and AI Mode in Search. No free-tier or AI Plus access. Introductory API pricing is $2 per million input tokens and $10 per million output tokens; it rises to $4 and $20 after 30 November 2026. Google claims a #1 ranking on the Vals Index, which is its own benchmark claim. Watch the pricing step-up, and whether cheaper tiers gain access. Verified against Google's launch post · 2026-10-14",
+          "html": "<p><strong>Gemini 4 Argon: announced 30 September 2026, generally available 13 October 2026.</strong> Live for developers via the API in AI Studio and the Gemini platform and on Google Cloud, for AI Ultra subscribers in Antigravity, and for AI Ultra and Pro subscribers in the Gemini app and AI Mode in Search. No free-tier or AI Plus access. Introductory API pricing is $2 per million input tokens and $10 per million output tokens; it rises to $4 and $20 after 30 November 2026. Google claims a #1 ranking on the Vals Index, which is its own benchmark claim. Watch whether cheaper tiers gain access.\nOn 2 December, third-party coverage reported the step-up to $4 and $20 taking effect on 1 December for API use, with Carbon doubling the same way; Google's pricing page was not read.</p>",
+          "text": "Gemini 4 Argon: announced 30 September 2026, generally available 13 October 2026. Live for developers via the API in AI Studio and the Gemini platform and on Google Cloud, for AI Ultra subscribers in Antigravity, and for AI Ultra and Pro subscribers in the Gemini app and AI Mode in Search. No free-tier or AI Plus access. Introductory API pricing is $2 per million input tokens and $10 per million output tokens; it rises to $4 and $20 after 30 November 2026. Google claims a #1 ranking on the Vals Index, which is its own benchmark claim. Watch whether cheaper tiers gain access. On 2 December, third-party coverage reported the step-up to $4 and $20 taking effect on 1 December for API use, with Carbon doubling the same way; Google's pricing page was not read. Verified against Google's launch post · 2026-10-14 · the step-up Reported via aionx.co · 2026-12-02",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's launch post</a> · 2026-10-14</p>",
-          "updated": "2026-10-14",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's launch post</a> · 2026-10-14 · the step-up Reported via <a href=\"https://aionx.co/gemini-advanced-reviews/gemini-api-price-increase-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">aionx.co</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
           "sources": [
-            "Google"
+            "Google",
+            "aionx.co"
           ],
-          "due": "2026-11-30",
-          "due_label": "introductory pricing ends"
-        },
-        {
-          "headline": "<strong>Gemini 4 Carbon was announced on 28 October 2026 for vetted cyber defenders only, and opened to paying developers and AI Ultra subscribers on 10 November.</strong>",
-          "html": "<p><strong>Gemini 4 Carbon was announced on 28 October 2026 for vetted cyber defenders only, and opened to paying developers and AI Ultra subscribers on 10 November.</strong> It is available on the API's paid tiers in AI Studio and Gemini for business, and it is &quot;rolling out&quot; to AI Ultra in the Gemini app, AI Mode and Antigravity. Google does not call it generally available, and free, AI Plus and Pro users have no access. Introductory pricing matches Argon, $2 and $10 per million input and output tokens, rising to $4 and $20 after 30 November. Google claims #1 on the Artificial Analysis Intelligence Index v5.0; that is its own benchmark claim. This resolves the earlier Business Insider report of an internal build named Carbon. Watch the pricing step-up and whether lower tiers gain access.</p>",
-          "text": "Gemini 4 Carbon was announced on 28 October 2026 for vetted cyber defenders only, and opened to paying developers and AI Ultra subscribers on 10 November. It is available on the API's paid tiers in AI Studio and Gemini for business, and it is \"rolling out\" to AI Ultra in the Gemini app, AI Mode and Antigravity. Google does not call it generally available, and free, AI Plus and Pro users have no access. Introductory pricing matches Argon, $2 and $10 per million input and output tokens, rising to $4 and $20 after 30 November. Google claims #1 on the Artificial Analysis Intelligence Index v5.0; that is its own benchmark claim. This resolves the earlier Business Insider report of an internal build named Carbon. Watch the pricing step-up and whether lower tiers gain access. Verified against Google's posts of 28 October and 10 November · 2026-11-12",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against Google's posts of <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/\" target=\"_blank\" rel=\"noopener noreferrer\">28 October</a> and <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/\" target=\"_blank\" rel=\"noopener noreferrer\">10 November</a> · 2026-11-12</p>",
-          "updated": "2026-11-12",
-          "sources": [
-            "Google"
-          ],
-          "due": "2026-11-30",
-          "due_label": "introductory pricing ends"
+          "due": null,
+          "due_label": null
         },
         {
           "headline": "<strong>Universal Cart launched in the US on 15 October 2026, in Google Search and the Gemini app.</strong>",
@@ -2903,6 +3058,19 @@
           "due_label": null
         },
         {
+          "headline": "<strong>Gemini 4 Carbon was announced on 28 October 2026 for vetted cyber defenders only, and opened to paying developers and AI Ultra subscribers on 10 November.</strong>",
+          "html": "<p><strong>Gemini 4 Carbon was announced on 28 October 2026 for vetted cyber defenders only, and opened to paying developers and AI Ultra subscribers on 10 November.</strong> It is available on the API's paid tiers in AI Studio and Gemini for business, and it is &quot;rolling out&quot; to AI Ultra in the Gemini app, AI Mode and Antigravity. Google does not call it generally available, and free, AI Plus and Pro users have no access. Introductory pricing matches Argon, $2 and $10 per million input and output tokens, rising to $4 and $20 after 30 November. Google claims #1 on the Artificial Analysis Intelligence Index v5.0; that is its own benchmark claim. This resolves the earlier Business Insider report of an internal build named Carbon. Watch whether lower tiers gain access. The step-up was reported as taking effect on 1 December (see Argon).</p>",
+          "text": "Gemini 4 Carbon was announced on 28 October 2026 for vetted cyber defenders only, and opened to paying developers and AI Ultra subscribers on 10 November. It is available on the API's paid tiers in AI Studio and Gemini for business, and it is \"rolling out\" to AI Ultra in the Gemini app, AI Mode and Antigravity. Google does not call it generally available, and free, AI Plus and Pro users have no access. Introductory pricing matches Argon, $2 and $10 per million input and output tokens, rising to $4 and $20 after 30 November. Google claims #1 on the Artificial Analysis Intelligence Index v5.0; that is its own benchmark claim. This resolves the earlier Business Insider report of an internal build named Carbon. Watch whether lower tiers gain access. The step-up was reported as taking effect on 1 December (see Argon). Verified against Google's posts of 28 October and 10 November · 2026-11-12",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against Google's posts of <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/\" target=\"_blank\" rel=\"noopener noreferrer\">28 October</a> and <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/\" target=\"_blank\" rel=\"noopener noreferrer\">10 November</a> · 2026-11-12</p>",
+          "updated": "2026-11-12",
+          "sources": [
+            "Google"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>Gemini 4 Hydrogen was released on 12 November 2026, &quot;rolling out globally&quot; to the API, AI Studio, Gemini for business, the Gemini app and Google Search for all users.</strong>",
           "html": "<p><strong>Gemini 4 Hydrogen was released on 12 November 2026, &quot;rolling out globally&quot; to the API, AI Studio, Gemini for business, the Gemini app and Google Search for all users.</strong> Google positions it as the fast &quot;daily driver for agentic workflows&quot; below Carbon and Argon. It costs $1.50 per million input tokens and $7.50 per million output tokens across the full 1M-token context. Free Gemini app users get it only through auto model selection, and Antigravity access needs AI Pro or Ultra. Google does not call it generally available. Watch whether Alphabet links Hydrogen in Search to any change in Search revenue or ads on the Q4 call.</p>",
           "text": "Gemini 4 Hydrogen was released on 12 November 2026, \"rolling out globally\" to the API, AI Studio, Gemini for business, the Gemini app and Google Search for all users. Google positions it as the fast \"daily driver for agentic workflows\" below Carbon and Argon. It costs $1.50 per million input tokens and $7.50 per million output tokens across the full 1M-token context. Free Gemini app users get it only through auto model selection, and Antigravity access needs AI Pro or Ultra. Google does not call it generally available. Watch whether Alphabet links Hydrogen in Search to any change in Search revenue or ads on the Q4 call. Verified against Google's launch post and Search post · 2026-11-15",
@@ -2936,6 +3104,19 @@
           "status_html": "<p><strong>Unconfirmed</strong> · Google's blog feed checked up to 22 November · 2026-11-22</p>",
           "updated": "2026-11-22",
           "sources": [],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Business Insider reported on 30 November that Google plans to make Search a &quot;personal knowledge agent&quot; in 2027 and beyond.</strong>",
+          "html": "<p><strong>Business Insider reported on 30 November that Google plans to make Search a &quot;personal knowledge agent&quot; in 2027 and beyond.</strong> Per coverage, Search chief Liz Reid shared the internal roadmap in October; the agent would make recommendations and carry out tasks, using broad access to users' apps and data. Google has not announced it. The sub credits the report for the 30 November rally. Watch for a Google announcement, a launch date, and any word on how it carries ads.</p>",
+          "text": "Business Insider reported on 30 November that Google plans to make Search a \"personal knowledge agent\" in 2027 and beyond. Per coverage, Search chief Liz Reid shared the internal roadmap in October; the agent would make recommendations and carry out tasks, using broad access to users' apps and data. Google has not announced it. The sub credits the report for the 30 November rally. Watch for a Google announcement, a launch date, and any word on how it carries ads. Reported · via Yahoo Finance ; the Business Insider article was not read · 2026-12-02",
+          "status": "reported",
+          "status_html": "<p>Reported · via <a href=\"https://finance.yahoo.com/technology/ai/articles/google-wants-search-become-personal-231613908.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a>; the Business Insider article was not read · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "Yahoo Finance"
+          ],
           "due": null,
           "due_label": null
         },
@@ -3164,19 +3345,6 @@
       "lead_html": null,
       "items": [
         {
-          "headline": "<strong>A securities class action over the delayed Gemini 3.5 Pro launch has a lead-plaintiff deadline of 1 December 2026.</strong>",
-          "html": "<p><strong>A securities class action over the delayed Gemini 3.5 Pro launch has a lead-plaintiff deadline of 1 December 2026.</strong> Filed in the Northern District of California for purchasers between 19 May and 16 July 2026, it alleges Alphabet promised a June 2026 launch while not disclosing disappointing training results, and names Sundar Pichai and Anat Ashkenazi under Sections 10(b) and 20(a). Everything known about it here comes from law-firm notices, which are solicitations; the complaint and docket have not been read. Watch the deadline, any lead-plaintiff appointment, and whether Alphabet discloses the matter in its next 10-Q. The Q3 10-Q was filed on 29 October, but its legal-matters note was not readable in the fetch on 30 October, so this is still unchecked.</p>",
-          "text": "A securities class action over the delayed Gemini 3.5 Pro launch has a lead-plaintiff deadline of 1 December 2026. Filed in the Northern District of California for purchasers between 19 May and 16 July 2026, it alleges Alphabet promised a June 2026 launch while not disclosing disappointing training results, and names Sundar Pichai and Anat Ashkenazi under Sections 10(b) and 20(a). Everything known about it here comes from law-firm notices, which are solicitations; the complaint and docket have not been read. Watch the deadline, any lead-plaintiff appointment, and whether Alphabet discloses the matter in its next 10-Q. The Q3 10-Q was filed on 29 October, but its legal-matters note was not readable in the fetch on 30 October, so this is still unchecked. Reported · corroborating notices from Levi & Korsinsky and SueWallSt giving the same deadline · 2026-10-21",
-          "status": "reported",
-          "status_html": "<p>Reported · corroborating notices from <a href=\"https://www.globenewswire.com/news-release/2026/10/19/3383595/3080/en/googl-goog-shareholder-alert-alphabet-inc-securities-class-action-lawsuit-investors-should-contact-levi-korsinsky.html\" target=\"_blank\" rel=\"noopener noreferrer\">Levi &amp; Korsinsky</a> and <a href=\"https://www.globenewswire.com/news-release/2026/10/13/3380110/0/en/suewallst-reminds-shareholders-of-a-lead-plaintiff-deadline-of-december-1-2026-in-alphabet-inc-lawsuit-googl-goog.html\" target=\"_blank\" rel=\"noopener noreferrer\">SueWallSt</a> giving the same deadline · 2026-10-21</p>",
-          "updated": "2026-10-21",
-          "sources": [
-            "globenewswire.com"
-          ],
-          "due": "2026-12-01",
-          "due_label": "last day to move for lead plaintiff"
-        },
-        {
           "headline": "<strong>Texas governor-elect Gina Hinojosa has pledged a moratorium on data-centre approvals until the Legislature passes rules, and takes office on 19 January 2027.</strong>",
           "html": "<p><strong>Texas governor-elect Gina Hinojosa has pledged a moratorium on data-centre approvals until the Legislature passes rules, and takes office on 19 January 2027.</strong> She said before the election: &quot;When I am governor I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature to protect Texans.&quot; A Reddit post says she would let currently permitted projects finish, which was not confirmed. The sub treats slower building as good for Alphabet, which already has capacity. Watch for an executive order after 19 January and the 2027 legislative session.</p>",
           "text": "Texas governor-elect Gina Hinojosa has pledged a moratorium on data-centre approvals until the Legislature passes rules, and takes office on 19 January 2027. She said before the election: \"When I am governor I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature to protect Texans.\" A Reddit post says she would let currently permitted projects finish, which was not confirmed. The sub treats slower building as good for Alphabet, which already has capacity. Watch for an executive order after 19 January and the 2027 legislative session. Reported · States Newsroom and Reuters as syndicated by The Star ; no order exists yet · 2026-11-06",
@@ -3189,6 +3357,19 @@
           ],
           "due": "2027-01-19",
           "due_label": "inauguration"
+        },
+        {
+          "headline": "<strong>A securities class action over the delayed Gemini 3.5 Pro launch has a lead-plaintiff deadline of 1 December 2026.</strong>",
+          "html": "<p><strong>A securities class action over the delayed Gemini 3.5 Pro launch has a lead-plaintiff deadline of 1 December 2026.</strong> Filed in the Northern District of California for purchasers between 19 May and 16 July 2026, it alleges Alphabet promised a June 2026 launch while not disclosing disappointing training results, and names Sundar Pichai and Anat Ashkenazi under Sections 10(b) and 20(a). Everything known about it here comes from law-firm notices, which are solicitations; the complaint and docket have not been read. Watch the deadline, any lead-plaintiff appointment, and whether Alphabet discloses the matter in its next 10-Q. The Q3 10-Q was filed on 29 October, but its legal-matters note was not readable in the fetch on 30 October, so this is still unchecked.\nThe deadline passed on 1 December; a search on 2 December found no lead-plaintiff appointment, and one Robbins LLP notice gives 30 November instead. Watch for the appointment and any motion to dismiss.</p>",
+          "text": "A securities class action over the delayed Gemini 3.5 Pro launch has a lead-plaintiff deadline of 1 December 2026. Filed in the Northern District of California for purchasers between 19 May and 16 July 2026, it alleges Alphabet promised a June 2026 launch while not disclosing disappointing training results, and names Sundar Pichai and Anat Ashkenazi under Sections 10(b) and 20(a). Everything known about it here comes from law-firm notices, which are solicitations; the complaint and docket have not been read. Watch the deadline, any lead-plaintiff appointment, and whether Alphabet discloses the matter in its next 10-Q. The Q3 10-Q was filed on 29 October, but its legal-matters note was not readable in the fetch on 30 October, so this is still unchecked. The deadline passed on 1 December; a search on 2 December found no lead-plaintiff appointment, and one Robbins LLP notice gives 30 November instead. Watch for the appointment and any motion to dismiss. Reported · corroborating notices from Levi & Korsinsky and SueWallSt giving the same deadline · 2026-10-21",
+          "status": "reported",
+          "status_html": "<p>Reported · corroborating notices from <a href=\"https://www.globenewswire.com/news-release/2026/10/19/3383595/3080/en/googl-goog-shareholder-alert-alphabet-inc-securities-class-action-lawsuit-investors-should-contact-levi-korsinsky.html\" target=\"_blank\" rel=\"noopener noreferrer\">Levi &amp; Korsinsky</a> and <a href=\"https://www.globenewswire.com/news-release/2026/10/13/3380110/0/en/suewallst-reminds-shareholders-of-a-lead-plaintiff-deadline-of-december-1-2026-in-alphabet-inc-lawsuit-googl-goog.html\" target=\"_blank\" rel=\"noopener noreferrer\">SueWallSt</a> giving the same deadline · 2026-10-21</p>",
+          "updated": "2026-10-21",
+          "sources": [
+            "globenewswire.com"
+          ],
+          "due": null,
+          "due_label": null
         },
         {
           "headline": "<strong>Finland's regulator halted forest clearance and groundwork at Google's Muhos and Kajaani data-centre sites until their environmental impact assessments are complete.</strong>",
