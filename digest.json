@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-05",
   "meta": {
     "feed": "goog_stock",
     "title": "GOOG Stock Digest",
@@ -21,6 +21,130 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-05",
+      "title": "GOOG stock digest",
+      "intro_html": "<p>A thin run. The sub spent it on Anthropic's stock outrunning Alphabet's since the IPO, and on the stock fading back below $300 after the 30 November rally. No story qualified for Must know: Google announced a $17 billion Georgia data-centre campus and Gemini 4 Live on 2 December, both checked against Google's blog, but neither appeared on the sub's hot list, so each passes only one of the feed's tests. Both are under the Coverage check and in the tracker.</p>",
+      "sections": [
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A member asked about a &quot;corporate action&quot; notice on their holding, and commenters tied it to the dividend.</strong>",
+              "html": "<p><strong>A member asked about a &quot;corporate action&quot; notice on their holding, and commenters tied it to the dividend.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1ycjftv/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;What does this mean?&quot;</a> (11 points), a commenter says &quot;The Ex-Dividend date is December 7th&quot;. Alphabet's Q3 release gives 7 December as the record date for the $0.22 dividend payable 14 December, and states no ex-dividend date. The notice itself is an image that was not read.</p>",
+              "text": "A member asked about a \"corporate action\" notice on their holding, and commenters tied it to the dividend. In \"What does this mean?\" (11 points), a commenter says \"The Ex-Dividend date is December 7th\". Alphabet's Q3 release gives 7 December as the record date for the $0.22 dividend payable 14 December, and states no ex-dividend date. The notice itself is an image that was not read. Verified for the record and payable dates against the Q3 earnings release ; the ex-dividend date is the commenter's",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the record and payable dates against <a href=\"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 earnings release</a>; the ex-dividend date is the commenter's</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Valuation and price action",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Posters say it &quot;makes no sense&quot; that Anthropic's stock is rallying while Alphabet's fades.</strong>",
+              "html": "<p><strong>Posters say it &quot;makes no sense&quot; that Anthropic's stock is rallying while Alphabet's fades.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1ybqs5x/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Makes no sense&quot;</a> (48 points, 50 comments), the poster says ANT is &quot;up 50% in a week, bounced from below IPO price to instantly a new ATH&quot;. A reply at 12 points answers &quot;Bleeding to death? We just jumped 10% this week.&quot; Others say ANT has &quot;everyone fighting over 6% of their float&quot;, so it &quot;will swing faster (in both directions)&quot;, and that &quot;ANT going up benefits Google (they're shareholders)&quot;. In the gap-and-fade thread below, commenters put Anthropic at &quot;around 43% of Google&quot; while generating &quot;around 13% of its quarterly revenue&quot;, and at &quot;quickly approaching 60% of goog market cap&quot;; the two figures disagree. Per coverage found by search, ANT priced at $83, traded below that in its first week, and closed up 11% at $91.88 on 27 November. The 50% figure was not checked.</p>",
+              "text": "Posters say it \"makes no sense\" that Anthropic's stock is rallying while Alphabet's fades. In \"Makes no sense\" (48 points, 50 comments), the poster says ANT is \"up 50% in a week, bounced from below IPO price to instantly a new ATH\". A reply at 12 points answers \"Bleeding to death? We just jumped 10% this week.\" Others say ANT has \"everyone fighting over 6% of their float\", so it \"will swing faster (in both directions)\", and that \"ANT going up benefits Google (they're shareholders)\". In the gap-and-fade thread below, commenters put Anthropic at \"around 43% of Google\" while generating \"around 13% of its quarterly revenue\", and at \"quickly approaching 60% of goog market cap\"; the two figures disagree. Per coverage found by search, ANT priced at $83, traded below that in its first week, and closed up 11% at $91.88 on 27 November. The 50% figure was not checked. Single source · every percentage and ratio is as posted; the IPO price is Reported via AP on Spectrum News and the 27 November close via FourWeekMBA's headline , not opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · every percentage and ratio is as posted; the IPO price is Reported via <a href=\"https://mynews13.com/fl/orlando/ap-top-news/2026/11/19/anthropic-set-to-begin-trading-after-pricing-its-stock-at-83-per-share-in-biggest-ipo-on-record\" target=\"_blank\" rel=\"noopener noreferrer\">AP on Spectrum News</a> and the 27 November close via <a href=\"https://fourweekmba.com/ai-anthropic-closes-up-11-black-friday-best-day-since-debut/\" target=\"_blank\" rel=\"noopener noreferrer\">FourWeekMBA's headline</a>, not opened</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "mynews13.com",
+                "fourweekmba.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The complaint that GOOG fades every rally is back, now blamed on macro headlines.</strong>",
+              "html": "<p><strong>The complaint that GOOG fades every rally is back, now blamed on macro headlines.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1ybtari/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Another classic $GOOG gap-and-fade on macro news&quot;</a> (31 points), the poster says the stock fades &quot;the second a tariff headline or rate-cut rumor hits the wire&quot;. The top reply, at 25 points, asks why a five-year holder cares about daily moves, and a 9-point reply says it has &quot;nothing to do with macro&quot;. The daily threads of 2 to 4 December track the stock in the $280s and $290s and blame a falling Nasdaq; one asks what would happen if capex were cut sharply in mid-2027. The same complaint led the 29 November entry.</p>",
+              "text": "The complaint that GOOG fades every rally is back, now blamed on macro headlines. In \"Another classic $GOOG gap-and-fade on macro news\" (31 points), the poster says the stock fades \"the second a tariff headline or rate-cut rumor hits the wire\". The top reply, at 25 points, asks why a five-year holder cares about daily moves, and a 9-point reply says it has \"nothing to do with macro\". The daily threads of 2 to 4 December track the stock in the $280s and $290s and blame a falling Nasdaq; one asks what would happen if capex were cut sharply in mid-2027. The same complaint led the 29 November entry. Single source · opinion; prices as posted",
+              "status": "single-source",
+              "status_html": "<p>Single source · opinion; prices as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> GOOG_Stock (20 posts in the scan; comments read on nine threads).",
+              "html": "<p><strong>Read:</strong> GOOG_Stock (20 posts in the scan; comments read on nine threads). <strong>Sources checked:</strong> Alphabet's SEC filings on EDGAR, Google's blog through its RSS feed (last built 3 December; it also covers the Gemini models blog), Alphabet investor relations and the Google Cloud AI blog, all read through the web-fetch agent. Investor relations loaded but its Earnings and Recent Updates lists were empty, so no Q4 date was seen. The Cloud AI blog index has no dates; its top posts were already covered in earlier entries or are how-to posts.</p>",
+              "text": "Read: GOOG_Stock (20 posts in the scan; comments read on nine threads). Sources checked: Alphabet's SEC filings on EDGAR, Google's blog through its RSS feed (last built 3 December; it also covers the Gemini models blog), Alphabet investor relations and the Google Cloud AI blog, all read through the web-fetch agent. Investor relations loaded but its Earnings and Recent Updates lists were empty, so no Q4 date was seen. The Cloud AI blog index has no dates; its top posts were already covered in earlier entries or are how-to posts.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong>",
+              "html": "<p><strong>Announced, not discussed:</strong></p>\n<ul>\n<li><strong>Google announced a $17 billion data-centre campus in Columbia County, Georgia, on 2 December.</strong> Google's post: &quot;Today, we're announcing a $17 billion investment to develop a new data center campus in Columbia County, Georgia.&quot; It also expands Georgia energy-bill funding to $15 million and promises &quot;450 long-term operational roles&quot;. It gives no capacity, power source or timeline.</li>\n<li><strong>Google announced Gemini 4 Live and Gemini 4 Live Translate on 2 December, &quot;rolling out starting today&quot;.</strong> Gemini 4 Live is rolling out in the Gemini app and Search Live (globally &quot;over the coming weeks&quot;), and is in preview for developers in Antigravity, AI Studio and the Gemini Live API; Gemini for business is &quot;coming soon&quot;. Live Translate reaches the Translate app globally, Google Meet for eligible subscribers, and the developer API. Google gives no pricing. Its claims of 0.39-second initial latency and a 79.6% Tau Voice v2 score are its own benchmarks.</li>\n<li><strong>Alphabet filed two Form 4s on 2 December.</strong> Neither was opened, so the insiders and amounts are not given here.</li>\n<li><strong>Also on Google's blog since 2 December:</strong> mid-conversation instructions in the Gemini API, MedGemma 2 (an open healthcare model), the November AI recap, a Gemini builders showcase, the Pillowfort game-creation experiment, a Googlebook update, a post-quantum cryptography statement, YouTube Insights, holiday Gemini prompts and an ad-scam safety post. None was opened.</li>\n</ul>",
+              "text": "Announced, not discussed: Google announced a $17 billion data-centre campus in Columbia County, Georgia, on 2 December. Google's post: \"Today, we're announcing a $17 billion investment to develop a new data center campus in Columbia County, Georgia.\" It also expands Georgia energy-bill funding to $15 million and promises \"450 long-term operational roles\". It gives no capacity, power source or timeline. Google announced Gemini 4 Live and Gemini 4 Live Translate on 2 December, \"rolling out starting today\". Gemini 4 Live is rolling out in the Gemini app and Search Live (globally \"over the coming weeks\"), and is in preview for developers in Antigravity, AI Studio and the Gemini Live API; Gemini for business is \"coming soon\". Live Translate reaches the Translate app globally, Google Meet for eligible subscribers, and the developer API. Google gives no pricing. Its claims of 0.39-second initial latency and a 79.6% Tau Voice v2 score are its own benchmarks. Alphabet filed two Form 4s on 2 December. Neither was opened, so the insiders and amounts are not given here. Also on Google's blog since 2 December: mid-conversation instructions in the Gemini API, MedGemma 2 (an open healthcare model), the November AI recap, a Gemini builders showcase, the Pillowfort game-creation experiment, a Googlebook update, a post-quantum cryptography statement, YouTube Insights, holiday Gemini prompts and an ad-scam safety post. None was opened. Verified against Google's post Status: Verified against Google's post Status: Verified against the EDGAR filing list as read on 5 December Status: Verified against Google's blog RSS feed , titles only",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's post</a> Status: <strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's post</a> Status: <strong>Verified</strong> against the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001652044&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR filing list</a> as read on 5 December Status: <strong>Verified</strong> against <a href=\"https://blog.google/rss/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's blog RSS feed</a>, titles only</p>",
+              "updated": null,
+              "sources": [
+                "Google",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> the scan flagged none.",
+              "html": "<p><strong>Flagged terms set aside:</strong> the scan flagged none.</p>",
+              "text": "Flagged terms set aside: the scan flagged none.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Skipped under this feed&#x27;s guidance: &quot;Commitment tuning: Training reasoning models without annotated rationales&quot; (a link post with no readable content and no…",
+              "html": "<p>Skipped under this feed's guidance: &quot;Commitment tuning: Training reasoning models without annotated rationales&quot; (a link post with no readable content and no comments; a search found no paper by that name), &quot;Can you find the hidden message?&quot; (an unexplained chart at 0 points), &quot;Me perece un buen punto de compra GOOGL&quot; (a buy-timing post), and the daily threads beyond the price talk above. Already covered on 2 December and not materially changed: &quot;Warren Buffett bought GOOGLE. It's not just Greg Abel.&quot; (now 17 points, still no readable content and two generic replies), Buffett's death, both &quot;we are so back&quot; posts, &quot;People are so short-sighted on the stock.&quot;, the Search agent posts, the RSI post, the OpenRouter post, &quot;Sentiment change?&quot;, &quot;10% of NW&quot;, &quot;Free Money. 350%&quot;, &quot;GOOG needs compute&quot; and &quot;Google is underrated&quot;.</p>",
+              "text": "Skipped under this feed's guidance: \"Commitment tuning: Training reasoning models without annotated rationales\" (a link post with no readable content and no comments; a search found no paper by that name), \"Can you find the hidden message?\" (an unexplained chart at 0 points), \"Me perece un buen punto de compra GOOGL\" (a buy-timing post), and the daily threads beyond the price talk above. Already covered on 2 December and not materially changed: \"Warren Buffett bought GOOGLE. It's not just Greg Abel.\" (now 17 points, still no readable content and two generic replies), Buffett's death, both \"we are so back\" posts, \"People are so short-sighted on the stock.\", the Search agent posts, the RSI post, the OpenRouter post, \"Sentiment change?\", \"10% of NW\", \"Free Money. 350%\", \"GOOG needs compute\" and \"Google is underrated\".",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "GOOG stock digest",
@@ -3097,6 +3221,19 @@
           "due_label": null
         },
         {
+          "headline": "<strong>Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, &quot;rolling out starting today&quot;, with developer access in preview.</strong>",
+          "html": "<p><strong>Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, &quot;rolling out starting today&quot;, with developer access in preview.</strong> Gemini 4 Live reaches the Gemini app, Search Live (&quot;rolling out globally over the coming weeks&quot;) and intelligent eyewear (on shelves 10 December, initially in the US and Korea); developers get it &quot;in preview&quot; in Antigravity, AI Studio and the Gemini Live API; Gemini for business is &quot;coming soon&quot;. Live Translate reaches the Translate app globally in more than 70 languages, Google Meet for eligible subscribers, and the developer API. No pricing was given. Google's 0.39-second latency and 79.6% Tau Voice v2 figures are its own benchmarks. Watch for developer general availability and the Gemini for business release.</p>",
+          "text": "Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, \"rolling out starting today\", with developer access in preview. Gemini 4 Live reaches the Gemini app, Search Live (\"rolling out globally over the coming weeks\") and intelligent eyewear (on shelves 10 December, initially in the US and Korea); developers get it \"in preview\" in Antigravity, AI Studio and the Gemini Live API; Gemini for business is \"coming soon\". Live Translate reaches the Translate app globally in more than 70 languages, Google Meet for eligible subscribers, and the developer API. No pricing was given. Google's 0.39-second latency and 79.6% Tau Voice v2 figures are its own benchmarks. Watch for developer general availability and the Gemini for business release. Verified against Google's post · 2026-12-05",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's post</a> · 2026-12-05</p>",
+          "updated": "2026-12-05",
+          "sources": [
+            "Google"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>The sub claims a larger Gemini model called Krypton is coming, for &quot;trusted users&quot; only.</strong>",
           "html": "<p><strong>The sub claims a larger Gemini model called Krypton is coming, for &quot;trusted users&quot; only.</strong> It appears only in an unsourced r/GOOG_Stock post and leak blogs. The same post predicted Hydrogen, which shipped on 12 November, but Google's launch post names only Carbon and Argon alongside it. Resolve this entry when Google names Krypton.\nOn 18 November a commenter again said a new Gemini model would come &quot;possibly tomorrow&quot;, with no source.\nGoogle announced Gemini 4 Neon on 18 November, which is not Krypton, and its blog feed up to 22 November does not name Krypton.</p>",
           "text": "The sub claims a larger Gemini model called Krypton is coming, for \"trusted users\" only. It appears only in an unsourced r/GOOG_Stock post and leak blogs. The same post predicted Hydrogen, which shipped on 12 November, but Google's launch post names only Carbon and Argon alongside it. Resolve this entry when Google names Krypton. On 18 November a commenter again said a new Gemini model would come \"possibly tomorrow\", with no source. Google announced Gemini 4 Neon on 18 November, which is not Krypton, and its blog feed up to 22 November does not name Krypton. Unconfirmed · Google's blog feed checked up to 22 November · 2026-11-22",
@@ -3312,6 +3449,19 @@
           "due_label": null
         },
         {
+          "headline": "<strong>Google announced a $17 billion data-centre campus in Columbia County, Georgia, on 2 December 2026.</strong>",
+          "html": "<p><strong>Google announced a $17 billion data-centre campus in Columbia County, Georgia, on 2 December 2026.</strong> It also expands its Georgia energy-bill funding to $15 million, funds IBEW/NECA apprenticeship centres statewide, and promises &quot;thousands of construction jobs and 450 long-term operational roles&quot;. No capacity, power source or timeline was given; Georgia Power is pictured but no deal terms were stated. Watch for a capacity figure, a power agreement and a construction timeline.</p>",
+          "text": "Google announced a $17 billion data-centre campus in Columbia County, Georgia, on 2 December 2026. It also expands its Georgia energy-bill funding to $15 million, funds IBEW/NECA apprenticeship centres statewide, and promises \"thousands of construction jobs and 450 long-term operational roles\". No capacity, power source or timeline was given; Georgia Power is pictured but no deal terms were stated. Watch for a capacity figure, a power agreement and a construction timeline. Verified against Google's post · 2026-12-05",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's post</a> · 2026-12-05</p>",
+          "updated": "2026-12-05",
+          "sources": [
+            "Google"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>Isomorphic Labs raised $5 billion in a Series C on 17 November 2026, co-led by Greenoaks and Sequoia Capital, &quot;with continued significant investment from Alphabet&quot;.</strong>",
           "html": "<p><strong>Isomorphic Labs raised $5 billion in a Series C on 17 November 2026, co-led by Greenoaks and Sequoia Capital, &quot;with continued significant investment from Alphabet&quot;.</strong> No valuation was disclosed. Bloomberg had reported talks at about $50 billion. Isomorphic does not say how much Alphabet put in. Watch for any valuation, for how Alphabet accounts for the round in its Q4 results, and for Isomorphic's first clinical trials.</p>",
           "text": "Isomorphic Labs raised $5 billion in a Series C on 17 November 2026, co-led by Greenoaks and Sequoia Capital, \"with continued significant investment from Alphabet\". No valuation was disclosed. Bloomberg had reported talks at about $50 billion. Isomorphic does not say how much Alphabet put in. Watch for any valuation, for how Alphabet accounts for the round in its Q4 results, and for Isomorphic's first clinical trials. Verified against Isomorphic's post · the valuation is Reported · 2026-11-18",
@@ -3392,12 +3542,12 @@
       "lead_html": null,
       "items": [
         {
-          "headline": "<strong>The $0.22 quarterly dividend on Class A, B and C stock is payable 14 December 2026.</strong>",
-          "html": "<p><strong>The $0.22 quarterly dividend on Class A, B and C stock is payable 14 December 2026.</strong></p>",
-          "text": "The $0.22 quarterly dividend on Class A, B and C stock is payable 14 December 2026. Verified against the Q3 earnings release · 2026-10-30",
+          "headline": "<strong>The $0.22 quarterly dividend on Class A, B and C stock is payable 14 December 2026, to holders of record on 7 December.</strong>",
+          "html": "<p><strong>The $0.22 quarterly dividend on Class A, B and C stock is payable 14 December 2026, to holders of record on 7 December.</strong> The release states no ex-dividend date; a commenter on 4 December gave 7 December.</p>",
+          "text": "The $0.22 quarterly dividend on Class A, B and C stock is payable 14 December 2026, to holders of record on 7 December. The release states no ex-dividend date; a commenter on 4 December gave 7 December. Verified against the Q3 earnings release · 2026-10-30 · record date 2026-12-05",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against the Q3 earnings release · 2026-10-30</p>",
-          "updated": "2026-10-30",
+          "status_html": "<p><strong>Verified</strong> against the Q3 earnings release · 2026-10-30 · record date 2026-12-05</p>",
+          "updated": "2026-12-05",
           "sources": [],
           "due": "2026-12-14",
           "due_label": "dividend payable"
@@ -3448,21 +3598,6 @@
       "lead_html": null,
       "items": [
         {
-          "headline": "<strong>The sub claims an Anthropic IPO is coming &quot;in the middle of November&quot; at a $1.5–2 trillion valuation and is draining liquidity from GOOG.</strong>",
-          "html": "<p><strong>The sub claims an Anthropic IPO is coming &quot;in the middle of November&quot; at a $1.5–2 trillion valuation and is draining liquidity from GOOG.</strong> No source was given. Secondary coverage reports a confidential filing and investor talk of that valuation range, but no announced date. Resolve when Anthropic sets a date, which would also give Alphabet's stake.\nAfter the 5 November sell-off, a WSJ report pasted on r/stocks and r/investing says Anthropic is aiming for &quot;the week before Thanksgiving&quot;, and that three investors planning to participate say the valuation will likely come down, one saying &quot;closer to $1 trillion&quot;.\nAnthropic's S-1/A of 10 November, per GuruFocus coverage, offers 825 million shares at $70 to $78 on Nasdaq under &quot;ANT&quot;, with pricing expected on 18 November and trading on 19 November. Google has agreed to buy &quot;135,135,135 Class N shares, about $10 billion at the $74 midpoint, inside a $26 billion private placement&quot;. It is exercising an option from a March 2026 agreement, its ownership is capped at 14.99%, and the purchase depends on the IPO closing. Per that coverage, Reuters values Google's stake at about $139 billion at $78. Resolve this entry once the IPO prices and Alphabet reports the stake.\nOn 18 November no final price had been reported yet; pricing was still expected that evening. Coverage now gives the full $26 billion placement: Google and Nvidia $10 billion each, AMD $2.5 billion, Broadcom, Micron and Microsoft $1 billion each, and TSMC $500 million. A commenter's claim that Microsoft is also buying $10 billion is not supported.\nOn 22 November the sub's posts treat the IPO as done: a pasted Benzinga article calls the company &quot;Anthropic, PBC (NASDAQ:ANT)&quot;, and commenters call Google's stake &quot;worth over $100b&quot;. The final price and Google's stake were not checked.</p>",
-          "text": "The sub claims an Anthropic IPO is coming \"in the middle of November\" at a $1.5–2 trillion valuation and is draining liquidity from GOOG. No source was given. Secondary coverage reports a confidential filing and investor talk of that valuation range, but no announced date. Resolve when Anthropic sets a date, which would also give Alphabet's stake. After the 5 November sell-off, a WSJ report pasted on r/stocks and r/investing says Anthropic is aiming for \"the week before Thanksgiving\", and that three investors planning to participate say the valuation will likely come down, one saying \"closer to $1 trillion\". Anthropic's S-1/A of 10 November, per GuruFocus coverage, offers 825 million shares at $70 to $78 on Nasdaq under \"ANT\", with pricing expected on 18 November and trading on 19 November. Google has agreed to buy \"135,135,135 Class N shares, about $10 billion at the $74 midpoint, inside a $26 billion private placement\". It is exercising an option from a March 2026 agreement, its ownership is capped at 14.99%, and the purchase depends on the IPO closing. Per that coverage, Reuters values Google's stake at about $139 billion at $78. Resolve this entry once the IPO prices and Alphabet reports the stake. On 18 November no final price had been reported yet; pricing was still expected that evening. Coverage now gives the full $26 billion placement: Google and Nvidia $10 billion each, AMD $2.5 billion, Broadcom, Micron and Microsoft $1 billion each, and TSMC $500 million. A commenter's claim that Microsoft is also buying $10 billion is not supported. On 22 November the sub's posts treat the IPO as done: a pasted Benzinga article calls the company \"Anthropic, PBC (NASDAQ:ANT)\", and commenters call Google's stake \"worth over $100b\". The final price and Google's stake were not checked. Reported for the terms and dates, via GuruFocus on Yahoo Finance , and for the placement split via FourWeekMBA · the S-1/A is Verified as filed but was not read · 2026-11-18 · earlier: the \"middle of November\" date was Unconfirmed on 2026-10-27, and the WSJ report was Reported as pasted on 2026-11-06",
-          "status": "reported",
-          "status_html": "<p>Reported for the terms and dates, via <a href=\"https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-google-commits-175810483.html\" target=\"_blank\" rel=\"noopener noreferrer\">GuruFocus on Yahoo Finance</a>, and for the placement split via <a href=\"https://fourweekmba.com/ai-nvidia-google-buy-10b-each-of-anthropics-26b-placement/\" target=\"_blank\" rel=\"noopener noreferrer\">FourWeekMBA</a> · the <a href=\"https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/0001628280-26-072484-index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">S-1/A</a> is <strong>Verified</strong> as filed but was not read · 2026-11-18 · earlier: the &quot;middle of November&quot; date was <strong>Unconfirmed</strong> on 2026-10-27, and the WSJ report was Reported as pasted on 2026-11-06</p>",
-          "updated": "2026-11-18",
-          "sources": [
-            "Yahoo Finance",
-            "fourweekmba.com",
-            "SEC filing"
-          ],
-          "due": "2026-11-19",
-          "due_label": "ANT expected to start trading"
-        },
-        {
           "headline": "<strong>Alphabet trades at an &quot;execution discount&quot;.</strong>",
           "html": "<p><strong>Alphabet trades at an &quot;execution discount&quot;.</strong> The sub's explanation for the stock falling on good news is that the market doubts leadership can ship on time. It is argued from release timing, not from any data.\nSince Argon shipped on 13 October the claim has been restated as a model-quality discount rather than a timing one, and the best-received replies now attribute the stock to macro — CPI, bond yields, capital spending — instead.\nBy 21 October the argument has thinned to price levels — the 200-day moving average, and whether $360 returns — with the top replies in both threads saying only the 28 October results matter. The sub itself is now deferring the claim to the print rather than defending it.\nBy 24 October the sub's largest threads are about the drawdown itself (&quot;bear market&quot;, &quot;why is it trading like a meme stock&quot;), with the top replies calling it a short-term shake-out and a minority blaming capital spending and dependence on OpenAI and Anthropic demand.\nOn 27 October, the day before results, the largest thread marks the stock turning negative for the year; replies are almost all &quot;holding&quot; or &quot;bought more&quot;, and the only causal arguments are capital spending and selling ahead of an Anthropic IPO.\nAfter the 28 October results, posters put the fall at 12.6% to 14%. The sub no longer talks about an execution discount. Its explanations are now the 2027 capex line, negative free cash flow, and Search slowing to 12% growth.</p>",
           "text": "Alphabet trades at an \"execution discount\". The sub's explanation for the stock falling on good news is that the market doubts leadership can ship on time. It is argued from release timing, not from any data. Since Argon shipped on 13 October the claim has been restated as a model-quality discount rather than a timing one, and the best-received replies now attribute the stock to macro — CPI, bond yields, capital spending — instead. By 21 October the argument has thinned to price levels — the 200-day moving average, and whether $360 returns — with the top replies in both threads saying only the 28 October results matter. The sub itself is now deferring the claim to the print rather than defending it. By 24 October the sub's largest threads are about the drawdown itself (\"bear market\", \"why is it trading like a meme stock\"), with the top replies calling it a short-term shake-out and a minority blaming capital spending and dependence on OpenAI and Anthropic demand. On 27 October, the day before results, the largest thread marks the stock turning negative for the year; replies are almost all \"holding\" or \"bought more\", and the only causal arguments are capital spending and selling ahead of an Anthropic IPO. After the 28 October results, posters put the fall at 12.6% to 14%. The sub no longer talks about an execution discount. Its explanations are now the 2027 capex line, negative free cash flow, and Search slowing to 12% growth. Single source each time; a debate, not a finding · 2026-10-30",
@@ -3470,6 +3605,22 @@
           "status_html": "<p>Single source each time; a debate, not a finding · 2026-10-30</p>",
           "updated": "2026-10-30",
           "sources": [],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>The sub claims an Anthropic IPO is coming &quot;in the middle of November&quot; at a $1.5–2 trillion valuation and is draining liquidity from GOOG.</strong>",
+          "html": "<p><strong>The sub claims an Anthropic IPO is coming &quot;in the middle of November&quot; at a $1.5–2 trillion valuation and is draining liquidity from GOOG.</strong> No source was given. Secondary coverage reports a confidential filing and investor talk of that valuation range, but no announced date. Resolve when Anthropic sets a date, which would also give Alphabet's stake.\nAfter the 5 November sell-off, a WSJ report pasted on r/stocks and r/investing says Anthropic is aiming for &quot;the week before Thanksgiving&quot;, and that three investors planning to participate say the valuation will likely come down, one saying &quot;closer to $1 trillion&quot;.\nAnthropic's S-1/A of 10 November, per GuruFocus coverage, offers 825 million shares at $70 to $78 on Nasdaq under &quot;ANT&quot;, with pricing expected on 18 November and trading on 19 November. Google has agreed to buy &quot;135,135,135 Class N shares, about $10 billion at the $74 midpoint, inside a $26 billion private placement&quot;. It is exercising an option from a March 2026 agreement, its ownership is capped at 14.99%, and the purchase depends on the IPO closing. Per that coverage, Reuters values Google's stake at about $139 billion at $78. Resolve this entry once the IPO prices and Alphabet reports the stake.\nOn 18 November no final price had been reported yet; pricing was still expected that evening. Coverage now gives the full $26 billion placement: Google and Nvidia $10 billion each, AMD $2.5 billion, Broadcom, Micron and Microsoft $1 billion each, and TSMC $500 million. A commenter's claim that Microsoft is also buying $10 billion is not supported.\nOn 22 November the sub's posts treat the IPO as done: a pasted Benzinga article calls the company &quot;Anthropic, PBC (NASDAQ:ANT)&quot;, and commenters call Google's stake &quot;worth over $100b&quot;. The final price and Google's stake were not checked.\nPer AP, the IPO priced at $83 a share, above the $70 to $78 range, and ANT began trading on 19 November; AP does not mention Google's stake. On 5 December the sub's complaint is that ANT is rallying while GOOG fades. The entry stays open until Alphabet reports the stake, which the Q4 results should show; a headline also points to a lockup expiry, but the article would not load (<a href=\"https://mynews13.com/fl/orlando/ap-top-news/2026/11/19/anthropic-set-to-begin-trading-after-pricing-its-stock-at-83-per-share-in-biggest-ipo-on-record\" target=\"_blank\" rel=\"noopener noreferrer\">AP on Spectrum News</a>, Reported · 2026-12-05).</p>",
+          "text": "The sub claims an Anthropic IPO is coming \"in the middle of November\" at a $1.5–2 trillion valuation and is draining liquidity from GOOG. No source was given. Secondary coverage reports a confidential filing and investor talk of that valuation range, but no announced date. Resolve when Anthropic sets a date, which would also give Alphabet's stake. After the 5 November sell-off, a WSJ report pasted on r/stocks and r/investing says Anthropic is aiming for \"the week before Thanksgiving\", and that three investors planning to participate say the valuation will likely come down, one saying \"closer to $1 trillion\". Anthropic's S-1/A of 10 November, per GuruFocus coverage, offers 825 million shares at $70 to $78 on Nasdaq under \"ANT\", with pricing expected on 18 November and trading on 19 November. Google has agreed to buy \"135,135,135 Class N shares, about $10 billion at the $74 midpoint, inside a $26 billion private placement\". It is exercising an option from a March 2026 agreement, its ownership is capped at 14.99%, and the purchase depends on the IPO closing. Per that coverage, Reuters values Google's stake at about $139 billion at $78. Resolve this entry once the IPO prices and Alphabet reports the stake. On 18 November no final price had been reported yet; pricing was still expected that evening. Coverage now gives the full $26 billion placement: Google and Nvidia $10 billion each, AMD $2.5 billion, Broadcom, Micron and Microsoft $1 billion each, and TSMC $500 million. A commenter's claim that Microsoft is also buying $10 billion is not supported. On 22 November the sub's posts treat the IPO as done: a pasted Benzinga article calls the company \"Anthropic, PBC (NASDAQ:ANT)\", and commenters call Google's stake \"worth over $100b\". The final price and Google's stake were not checked. Per AP, the IPO priced at $83 a share, above the $70 to $78 range, and ANT began trading on 19 November; AP does not mention Google's stake. On 5 December the sub's complaint is that ANT is rallying while GOOG fades. The entry stays open until Alphabet reports the stake, which the Q4 results should show; a headline also points to a lockup expiry, but the article would not load ( AP on Spectrum News , Reported · 2026-12-05). Reported for the terms and dates, via GuruFocus on Yahoo Finance , and for the placement split via FourWeekMBA · the S-1/A is Verified as filed but was not read · 2026-11-18 · earlier: the \"middle of November\" date was Unconfirmed on 2026-10-27, and the WSJ report was Reported as pasted on 2026-11-06",
+          "status": "reported",
+          "status_html": "<p>Reported for the terms and dates, via <a href=\"https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-google-commits-175810483.html\" target=\"_blank\" rel=\"noopener noreferrer\">GuruFocus on Yahoo Finance</a>, and for the placement split via <a href=\"https://fourweekmba.com/ai-nvidia-google-buy-10b-each-of-anthropics-26b-placement/\" target=\"_blank\" rel=\"noopener noreferrer\">FourWeekMBA</a> · the <a href=\"https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/0001628280-26-072484-index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">S-1/A</a> is <strong>Verified</strong> as filed but was not read · 2026-11-18 · earlier: the &quot;middle of November&quot; date was <strong>Unconfirmed</strong> on 2026-10-27, and the WSJ report was Reported as pasted on 2026-11-06</p>",
+          "updated": "2026-11-18",
+          "sources": [
+            "mynews13.com",
+            "Yahoo Finance",
+            "fourweekmba.com",
+            "SEC filing"
+          ],
           "due": null,
           "due_label": null
         },
