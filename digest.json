@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-11",
   "meta": {
     "feed": "goog_stock",
     "title": "GOOG Stock Digest",
@@ -21,6 +21,156 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-11",
+      "title": "GOOG stock digest",
+      "intro_html": "<p>Mostly reaction. The sub spent this run on the stock's slide toward $260, which posters call Alphabet's second-worst year since 2016, and argued over whether Gemini's strength should count when AI stocks are selling off. No story qualified for Must know: Alphabet filed nothing on EDGAR after 2 December, and Google's blog posted only product updates from 9 to 11 December.</p>",
+      "sections": [
+        {
+          "heading": "Valuation and price action",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Posters say 2026 is Alphabet's second-worst year since 2016, and put the year-to-date loss at about 13%.</strong>",
+              "html": "<p><strong>Posters say 2026 is Alphabet's second-worst year since 2016, and put the year-to-date loss at about 13%.</strong> <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yi9js8/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Google 2026 = 2nd Worst Year since 2016.&quot;</a> (82 points) is a chart post with no readable content. <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yhmbhv/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;13% down YTD&quot;</a> (53 points) and <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yi6ryl/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Perspective&quot;</a> carry the same figure; the second lists yearly returns of &quot;+58.3%&quot;, &quot;+36.1%&quot; and &quot;+66.0%&quot; for 2023 to 2025 and &quot;-13.1%&quot; for 2026. A commenter says GOOGL &quot;had never turn negative YTD for 2 years in a row since its debut in 2004&quot;. A separate post says the stock fell 3.68% in one day, and its title talks about $250 (<a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yhtp23/\" target=\"_blank\" rel=\"noopener noreferrer\">link post</a>). Another post's title puts it at $260. A search found no coverage of that day's fall. The newest report it found, from Gotrade, has GOOGL closing at $285.39 on 4 December, down about 2.2%, in an AI-stock sell-off.</p>",
+              "text": "Posters say 2026 is Alphabet's second-worst year since 2016, and put the year-to-date loss at about 13%. \"Google 2026 = 2nd Worst Year since 2016.\" (82 points) is a chart post with no readable content. \"13% down YTD\" (53 points) and \"Perspective\" carry the same figure; the second lists yearly returns of \"+58.3%\", \"+36.1%\" and \"+66.0%\" for 2023 to 2025 and \"-13.1%\" for 2026. A commenter says GOOGL \"had never turn negative YTD for 2 years in a row since its debut in 2004\". A separate post says the stock fell 3.68% in one day, and its title talks about $250 ( link post ). Another post's title puts it at $260. A search found no coverage of that day's fall. The newest report it found, from Gotrade, has GOOGL closing at $285.39 on 4 December, down about 2.2%, in an AI-stock sell-off. Single source · every return, percentage and price is as posted; the 4 December close is Reported via Gotrade , seen in search results and not opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · every return, percentage and price is as posted; the 4 December close is Reported via <a href=\"https://www.heygotrade.com/en/news/google-googl-stock-news-december-7-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Gotrade</a>, seen in search results and not opened</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "heygotrade.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A bull's seven-point list drew a point-by-point rebuttal: the AI sell-off hits Google too.</strong>",
+              "html": "<p><strong>A bull's seven-point list drew a point-by-point rebuttal: the AI sell-off hits Google too.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yi5x7k/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Am I missing something?&quot;</a> (52 points, 56 comments), the poster argues that Nvidia's troubles, neoclouds that &quot;can't fund build out&quot;, flat OpenAI revenue and demand for Gemini 4 Neon should all help Alphabet. The most detailed reply says each points the other way: &quot;If end user demand was skyrocketing, neoclouds wouldn't have issues funding buildout&quot;. It also says Google's Anthropic stake &quot;is larger than Anthropic's entire float&quot;, so the gain can't be realised. Another reply says &quot;Goog is in cash flow jail&quot; until free cash flow turns positive. A reply to that expects Q4 &quot;to be brutal&quot; because of 2027 spending. Others blame tax-loss selling in December. The thread's claims about Nvidia and the neoclouds were not checked. Per a Gotrade report found by search, the 4 December sell-off followed a Wall Street Journal report that OpenAI's revenue was running nearly 20% below internal expectations.</p>",
+              "text": "A bull's seven-point list drew a point-by-point rebuttal: the AI sell-off hits Google too. In \"Am I missing something?\" (52 points, 56 comments), the poster argues that Nvidia's troubles, neoclouds that \"can't fund build out\", flat OpenAI revenue and demand for Gemini 4 Neon should all help Alphabet. The most detailed reply says each points the other way: \"If end user demand was skyrocketing, neoclouds wouldn't have issues funding buildout\". It also says Google's Anthropic stake \"is larger than Anthropic's entire float\", so the gain can't be realised. Another reply says \"Goog is in cash flow jail\" until free cash flow turns positive. A reply to that expects Q4 \"to be brutal\" because of 2027 spending. Others blame tax-loss selling in December. The thread's claims about Nvidia and the neoclouds were not checked. Per a Gotrade report found by search, the 4 December sell-off followed a Wall Street Journal report that OpenAI's revenue was running nearly 20% below internal expectations. Single source · opinion; the OpenAI report is Reported via Gotrade , and the WSJ article was not read",
+              "status": "single-source",
+              "status_html": "<p>Single source · opinion; the OpenAI report is Reported via <a href=\"https://www.heygotrade.com/en/news/google-googl-stock-news-december-7-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Gotrade</a>, and the WSJ article was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "heygotrade.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Posters complain that the stock &quot;drops on good news&quot; even though Gemini is well received.</strong>",
+              "html": "<p><strong>Posters complain that the stock &quot;drops on good news&quot; even though Gemini is well received.</strong> <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yhon9v/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Everyone glazing Gemini and stock drops on good news.&quot;</a> (155 points) was the run's top post. One commenter says they cancelled their OpenAI and Anthropic plans for Gemini's Max plan because Hydrogen is &quot;so damn good&quot;. Another blames the macro picture and possible neocloud failures. A third says the cause is &quot;capex and possible disruption to search&quot;, and that having the best model &quot;doesn't mean much&quot; without an ecosystem moat. <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yhlbte/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;I love this stock&quot;</a> (140 points) and <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yhn410/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;I feel like a total idiot&quot;</a> (131 points) are mostly loss-sharing. Their top replies say &quot;Whole market's down&quot; and compare Anthropic's rise with Alphabet's fall. The 11 December daily thread asks &quot;why i Goog moving opposite of every other tech&quot;, and no one answers. This continues the &quot;execution discount&quot; debate in the tracker.</p>",
+              "text": "Posters complain that the stock \"drops on good news\" even though Gemini is well received. \"Everyone glazing Gemini and stock drops on good news.\" (155 points) was the run's top post. One commenter says they cancelled their OpenAI and Anthropic plans for Gemini's Max plan because Hydrogen is \"so damn good\". Another blames the macro picture and possible neocloud failures. A third says the cause is \"capex and possible disruption to search\", and that having the best model \"doesn't mean much\" without an ecosystem moat. \"I love this stock\" (140 points) and \"I feel like a total idiot\" (131 points) are mostly loss-sharing. Their top replies say \"Whole market's down\" and compare Anthropic's rise with Alphabet's fall. The 11 December daily thread asks \"why i Goog moving opposite of every other tech\", and no one answers. This continues the \"execution discount\" debate in the tracker. Single source · opinion",
+              "status": "single-source",
+              "status_html": "<p>Single source · opinion</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A post says Google Cloud &quot;will be as big as search in just few years&quot;, and commenters argue over whether Cloud's market is as safe.</strong>",
+              "html": "<p><strong>A post says Google Cloud &quot;will be as big as search in just few years&quot;, and commenters argue over whether Cloud's market is as safe.</strong> In <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yhslnv/\" target=\"_blank\" rel=\"noopener noreferrer\">the link post</a> (90 points), a 10-point reply says &quot;Search was a monopoly, Cloud is competitive as hell&quot;. Another answers that Cloud margins are &quot;over 30% now&quot;. One commenter says Anthropic's disclosed commitments are &quot;about 20% of clouds backlog&quot;, and that OpenAI does little business with Google. Another cites Morningstar expecting Cloud to reach 46% of Alphabet's revenue &quot;over the next five years&quot;, and a Bank of America sum-of-the-parts that values Cloud at nearly twice the core services. None of these figures was checked. The tracker's Q3 figures are $11.1 billion of Cloud operating income on $30.7 billion of revenue.</p>",
+              "text": "A post says Google Cloud \"will be as big as search in just few years\", and commenters argue over whether Cloud's market is as safe. In the link post (90 points), a 10-point reply says \"Search was a monopoly, Cloud is competitive as hell\". Another answers that Cloud margins are \"over 30% now\". One commenter says Anthropic's disclosed commitments are \"about 20% of clouds backlog\", and that OpenAI does little business with Google. Another cites Morningstar expecting Cloud to reach 46% of Alphabet's revenue \"over the next five years\", and a Bank of America sum-of-the-parts that values Cloud at nearly twice the core services. None of these figures was checked. The tracker's Q3 figures are $11.1 billion of Cloud operating income on $30.7 billion of revenue. Single source · figures as posted",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Analyst coverage",
+          "category": "analysts",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A post says JPMorgan named GOOGL one of its &quot;Best Ideas for 2027&quot;.</strong>",
+              "html": "<p><strong>A post says JPMorgan named GOOGL one of its &quot;Best Ideas for 2027&quot;.</strong> <a href=\"https://www.reddit.com/r/GOOG_Stock/comments/1yidf6g/\" target=\"_blank\" rel=\"noopener noreferrer\">The link post</a> (7 points) has no readable content. One reply says &quot;So did Barron's&quot;; another says &quot;best ideas for short sellers&quot;.</p>",
+              "text": "A post says JPMorgan named GOOGL one of its \"Best Ideas for 2027\". The link post (7 points) has no readable content. One reply says \"So did Barron's\"; another says \"best ideas for short sellers\". Unconfirmed · a search found no 2027 Best Ideas list from JPMorgan. The closest result is a 247 Wall St headline of 9 November, \" JPMorgan Just Removed Alphabet From Its Analyst Focus List \". The search summary says the firm kept an Overweight rating, and the article was not opened.",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · a search found no 2027 Best Ideas list from JPMorgan. The closest result is a 247 Wall St headline of 9 November, &quot;<a href=\"https://247wallst.com/investing/2026/11/09/jpmorgan-just-removed-alphabet-from-its-analyst-focus-list/\" target=\"_blank\" rel=\"noopener noreferrer\">JPMorgan Just Removed Alphabet From Its Analyst Focus List</a>&quot;. The search summary says the firm kept an Overweight rating, and the article was not opened.</p>",
+              "updated": null,
+              "sources": [
+                "r/GOOG_Stock",
+                "247wallst.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> GOOG_Stock (24 posts in the scan; comments read on eleven threads, and one fetch timed out before a retry worked).",
+              "html": "<p><strong>Read:</strong> GOOG_Stock (24 posts in the scan; comments read on eleven threads, and one fetch timed out before a retry worked). <strong>Sources checked:</strong> Alphabet's SEC filings on EDGAR, Google's blog through its RSS feed (last built 11 December; it also covers the Gemini models blog), Alphabet investor relations and the Google Cloud AI blog, all read through the web-fetch agent. The agent could not set the requested User-Agent for EDGAR, but the page loaded. Investor relations loaded, but its Earnings and News lists were empty, so no Q4 date was seen. The Cloud AI blog index has no dates, so nothing could be placed in the window.</p>",
+              "text": "Read: GOOG_Stock (24 posts in the scan; comments read on eleven threads, and one fetch timed out before a retry worked). Sources checked: Alphabet's SEC filings on EDGAR, Google's blog through its RSS feed (last built 11 December; it also covers the Gemini models blog), Alphabet investor relations and the Google Cloud AI blog, all read through the web-fetch agent. The agent could not set the requested User-Agent for EDGAR, but the page loaded. Investor relations loaded, but its Earnings and News lists were empty, so no Q4 date was seen. The Cloud AI blog index has no dates, so nothing could be placed in the window.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong>",
+              "html": "<p><strong>Announced, not discussed:</strong></p>\n<ul>\n<li><strong>Alphabet filed nothing on EDGAR after 2 December.</strong> The latest filings are still the two Form 4s of 2 December.</li>\n<li><strong>Google's intelligent eyewear reached shelves, and Search Live added visual responses for Gemini 4 Live, both posted on 10 December.</strong> Both continue the Gemini 4 Live rollout in the tracker. Neither post was opened.</li>\n<li><strong>Also on Google's blog from 9 to 11 December:</strong> a transcription model post naming Gemini Transcribe 1, Nano Banana trends of 2026, UCP checkout expanding across Google, new connected apps in Gemini, Chrome skills updates, AI Ultra plans in eligible coding agents, Gemini Notebook quality updates, SynthID Detector updates, Playground expanding to more countries, the December Demand Gen Drop, a fraud advisory, Fitbit Air workouts, Googlebook indie games, a health-AI retrospective, the AMA AI certificate, a Farm Bureau partnership, an Illinois quantum workforce programme and the AI for climate accelerator demo day. None was opened, and none on its title changes what Alphabet sells or spends on.</li>\n</ul>",
+              "text": "Announced, not discussed: Alphabet filed nothing on EDGAR after 2 December. The latest filings are still the two Form 4s of 2 December. Google's intelligent eyewear reached shelves, and Search Live added visual responses for Gemini 4 Live, both posted on 10 December. Both continue the Gemini 4 Live rollout in the tracker. Neither post was opened. Also on Google's blog from 9 to 11 December: a transcription model post naming Gemini Transcribe 1, Nano Banana trends of 2026, UCP checkout expanding across Google, new connected apps in Gemini, Chrome skills updates, AI Ultra plans in eligible coding agents, Gemini Notebook quality updates, SynthID Detector updates, Playground expanding to more countries, the December Demand Gen Drop, a fraud advisory, Fitbit Air workouts, Googlebook indie games, a health-AI retrospective, the AMA AI certificate, a Farm Bureau partnership, an Illinois quantum workforce programme and the AI for climate accelerator demo day. None was opened, and none on its title changes what Alphabet sells or spends on. Verified against the EDGAR filing list as read on 11 December Status: Verified against Google's blog RSS feed, titles only: eyewear , Search Live Status: Verified against Google's blog RSS feed , titles only",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001652044&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR filing list</a> as read on 11 December Status: <strong>Verified</strong> against Google's blog RSS feed, titles only: <a href=\"https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/\" target=\"_blank\" rel=\"noopener noreferrer\">eyewear</a>, <a href=\"https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/\" target=\"_blank\" rel=\"noopener noreferrer\">Search Live</a> Status: <strong>Verified</strong> against <a href=\"https://blog.google/rss/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's blog RSS feed</a>, titles only</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing",
+                "Google"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> the scan flagged none.",
+              "html": "<p><strong>Flagged terms set aside:</strong> the scan flagged none.</p>",
+              "text": "Flagged terms set aside: the scan flagged none.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Skipped under this feed&#x27;s guidance: position and loss posts (&quot;Is it over?",
+              "html": "<p>Skipped under this feed's guidance: position and loss posts (&quot;Is it over? -20% YTD…&quot;, &quot;I got $50K locked up at $343 average…&quot;, &quot;Entry&quot;, &quot;What am i missing?&quot;, &quot;Wish i had more powder&quot;, &quot;The way I see it&quot;, &quot;Screaming Buy&quot;, &quot;I am losing hope. I don't know.&quot;, &quot;GOOG $260, I had to vent!&quot;), &quot;Google under 200$ soon?&quot;, &quot;Ads in AIO&quot; (a link post with no readable content and no comments), &quot;GOOG base case DCF valuation after rate hike expectations changed&quot; (no readable content and no comments), the IBM and Buffett comparison post, and a post promoting another subreddit.</p>",
+              "text": "Skipped under this feed's guidance: position and loss posts (\"Is it over? -20% YTD…\", \"I got $50K locked up at $343 average…\", \"Entry\", \"What am i missing?\", \"Wish i had more powder\", \"The way I see it\", \"Screaming Buy\", \"I am losing hope. I don't know.\", \"GOOG $260, I had to vent!\"), \"Google under 200$ soon?\", \"Ads in AIO\" (a link post with no readable content and no comments), \"GOOG base case DCF valuation after rate hike expectations changed\" (no readable content and no comments), the IBM and Buffett comparison post, and a post promoting another subreddit.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "GOOG stock digest",
@@ -3377,11 +3527,11 @@
         },
         {
           "headline": "<strong>Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, &quot;rolling out starting today&quot;, with developer access in preview.</strong>",
-          "html": "<p><strong>Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, &quot;rolling out starting today&quot;, with developer access in preview.</strong> Gemini 4 Live reaches the Gemini app, Search Live (&quot;rolling out globally over the coming weeks&quot;) and intelligent eyewear (on shelves 10 December, initially in the US and Korea); developers get it &quot;in preview&quot; in Antigravity, AI Studio and the Gemini Live API; Gemini for business is &quot;coming soon&quot;. Live Translate reaches the Translate app globally in more than 70 languages, Google Meet for eligible subscribers, and the developer API. No pricing was given. Google's 0.39-second latency and 79.6% Tau Voice v2 figures are its own benchmarks. Watch for developer general availability and the Gemini for business release.</p>",
-          "text": "Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, \"rolling out starting today\", with developer access in preview. Gemini 4 Live reaches the Gemini app, Search Live (\"rolling out globally over the coming weeks\") and intelligent eyewear (on shelves 10 December, initially in the US and Korea); developers get it \"in preview\" in Antigravity, AI Studio and the Gemini Live API; Gemini for business is \"coming soon\". Live Translate reaches the Translate app globally in more than 70 languages, Google Meet for eligible subscribers, and the developer API. No pricing was given. Google's 0.39-second latency and 79.6% Tau Voice v2 figures are its own benchmarks. Watch for developer general availability and the Gemini for business release. Verified against Google's post · 2026-12-05",
+          "html": "<p><strong>Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, &quot;rolling out starting today&quot;, with developer access in preview.</strong> Gemini 4 Live reaches the Gemini app, Search Live (&quot;rolling out globally over the coming weeks&quot;) and intelligent eyewear (on shelves 10 December, initially in the US and Korea); developers get it &quot;in preview&quot; in Antigravity, AI Studio and the Gemini Live API; Gemini for business is &quot;coming soon&quot;. Live Translate reaches the Translate app globally in more than 70 languages, Google Meet for eligible subscribers, and the developer API. No pricing was given. Google's 0.39-second latency and 79.6% Tau Voice v2 figures are its own benchmarks. Watch for developer general availability and the Gemini for business release.\nOn 10 December Google's blog posted &quot;Intelligent eyewear is here&quot; and &quot;Search Live adds new visual responses for your voice conversations&quot;, both titles only, not opened.</p>",
+          "text": "Gemini 4 Live and Gemini 4 Live Translate were announced on 2 December 2026, \"rolling out starting today\", with developer access in preview. Gemini 4 Live reaches the Gemini app, Search Live (\"rolling out globally over the coming weeks\") and intelligent eyewear (on shelves 10 December, initially in the US and Korea); developers get it \"in preview\" in Antigravity, AI Studio and the Gemini Live API; Gemini for business is \"coming soon\". Live Translate reaches the Translate app globally in more than 70 languages, Google Meet for eligible subscribers, and the developer API. No pricing was given. Google's 0.39-second latency and 79.6% Tau Voice v2 figures are its own benchmarks. Watch for developer general availability and the Gemini for business release. On 10 December Google's blog posted \"Intelligent eyewear is here\" and \"Search Live adds new visual responses for your voice conversations\", both titles only, not opened. Verified against Google's post · 2026-12-05 · the 10 December posts Verified against Google's blog RSS feed, titles only · 2026-12-11",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's post</a> · 2026-12-05</p>",
-          "updated": "2026-12-05",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's post</a> · 2026-12-05 · the 10 December posts <strong>Verified</strong> against Google's blog RSS feed, titles only · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
             "Google"
           ],
@@ -3767,11 +3917,11 @@
       "items": [
         {
           "headline": "<strong>Alphabet trades at an &quot;execution discount&quot;.</strong>",
-          "html": "<p><strong>Alphabet trades at an &quot;execution discount&quot;.</strong> The sub's explanation for the stock falling on good news is that the market doubts leadership can ship on time. It is argued from release timing, not from any data.\nSince Argon shipped on 13 October the claim has been restated as a model-quality discount rather than a timing one, and the best-received replies now attribute the stock to macro — CPI, bond yields, capital spending — instead.\nBy 21 October the argument has thinned to price levels — the 200-day moving average, and whether $360 returns — with the top replies in both threads saying only the 28 October results matter. The sub itself is now deferring the claim to the print rather than defending it.\nBy 24 October the sub's largest threads are about the drawdown itself (&quot;bear market&quot;, &quot;why is it trading like a meme stock&quot;), with the top replies calling it a short-term shake-out and a minority blaming capital spending and dependence on OpenAI and Anthropic demand.\nOn 27 October, the day before results, the largest thread marks the stock turning negative for the year; replies are almost all &quot;holding&quot; or &quot;bought more&quot;, and the only causal arguments are capital spending and selling ahead of an Anthropic IPO.\nAfter the 28 October results, posters put the fall at 12.6% to 14%. The sub no longer talks about an execution discount. Its explanations are now the 2027 capex line, negative free cash flow, and Search slowing to 12% growth.</p>",
-          "text": "Alphabet trades at an \"execution discount\". The sub's explanation for the stock falling on good news is that the market doubts leadership can ship on time. It is argued from release timing, not from any data. Since Argon shipped on 13 October the claim has been restated as a model-quality discount rather than a timing one, and the best-received replies now attribute the stock to macro — CPI, bond yields, capital spending — instead. By 21 October the argument has thinned to price levels — the 200-day moving average, and whether $360 returns — with the top replies in both threads saying only the 28 October results matter. The sub itself is now deferring the claim to the print rather than defending it. By 24 October the sub's largest threads are about the drawdown itself (\"bear market\", \"why is it trading like a meme stock\"), with the top replies calling it a short-term shake-out and a minority blaming capital spending and dependence on OpenAI and Anthropic demand. On 27 October, the day before results, the largest thread marks the stock turning negative for the year; replies are almost all \"holding\" or \"bought more\", and the only causal arguments are capital spending and selling ahead of an Anthropic IPO. After the 28 October results, posters put the fall at 12.6% to 14%. The sub no longer talks about an execution discount. Its explanations are now the 2027 capex line, negative free cash flow, and Search slowing to 12% growth. Single source each time; a debate, not a finding · 2026-10-30",
+          "html": "<p><strong>Alphabet trades at an &quot;execution discount&quot;.</strong> The sub's explanation for the stock falling on good news is that the market doubts leadership can ship on time. It is argued from release timing, not from any data.\nSince Argon shipped on 13 October the claim has been restated as a model-quality discount rather than a timing one, and the best-received replies now attribute the stock to macro — CPI, bond yields, capital spending — instead.\nBy 21 October the argument has thinned to price levels — the 200-day moving average, and whether $360 returns — with the top replies in both threads saying only the 28 October results matter. The sub itself is now deferring the claim to the print rather than defending it.\nBy 24 October the sub's largest threads are about the drawdown itself (&quot;bear market&quot;, &quot;why is it trading like a meme stock&quot;), with the top replies calling it a short-term shake-out and a minority blaming capital spending and dependence on OpenAI and Anthropic demand.\nOn 27 October, the day before results, the largest thread marks the stock turning negative for the year; replies are almost all &quot;holding&quot; or &quot;bought more&quot;, and the only causal arguments are capital spending and selling ahead of an Anthropic IPO.\nAfter the 28 October results, posters put the fall at 12.6% to 14%. The sub no longer talks about an execution discount. Its explanations are now the 2027 capex line, negative free cash flow, and Search slowing to 12% growth.\nOn 11 December the run's top post complains that the stock &quot;drops on good news&quot; despite Gemini's reception. Posters put the year-to-date loss at about 13%. The best-argued replies blame the AI-wide sell-off, &quot;cash flow jail&quot; and expected 2027 capex, not execution.</p>",
+          "text": "Alphabet trades at an \"execution discount\". The sub's explanation for the stock falling on good news is that the market doubts leadership can ship on time. It is argued from release timing, not from any data. Since Argon shipped on 13 October the claim has been restated as a model-quality discount rather than a timing one, and the best-received replies now attribute the stock to macro — CPI, bond yields, capital spending — instead. By 21 October the argument has thinned to price levels — the 200-day moving average, and whether $360 returns — with the top replies in both threads saying only the 28 October results matter. The sub itself is now deferring the claim to the print rather than defending it. By 24 October the sub's largest threads are about the drawdown itself (\"bear market\", \"why is it trading like a meme stock\"), with the top replies calling it a short-term shake-out and a minority blaming capital spending and dependence on OpenAI and Anthropic demand. On 27 October, the day before results, the largest thread marks the stock turning negative for the year; replies are almost all \"holding\" or \"bought more\", and the only causal arguments are capital spending and selling ahead of an Anthropic IPO. After the 28 October results, posters put the fall at 12.6% to 14%. The sub no longer talks about an execution discount. Its explanations are now the 2027 capex line, negative free cash flow, and Search slowing to 12% growth. On 11 December the run's top post complains that the stock \"drops on good news\" despite Gemini's reception. Posters put the year-to-date loss at about 13%. The best-argued replies blame the AI-wide sell-off, \"cash flow jail\" and expected 2027 capex, not execution. Single source each time; a debate, not a finding · 2026-12-11",
           "status": "single-source",
-          "status_html": "<p>Single source each time; a debate, not a finding · 2026-10-30</p>",
-          "updated": "2026-10-30",
+          "status_html": "<p>Single source each time; a debate, not a finding · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [],
           "due": null,
           "due_label": null
